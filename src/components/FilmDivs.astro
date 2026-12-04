@@ -1,0 +1,12 @@
+---
+const { title, type, date, genres } = Astro.props;
+---
+
+<div class="text-white p-5 m-5 border-2 flex-wrap w-fill">
+  <p class="text-center text-4xl">{title}</p>
+  <p class="text-center text-lg">{date}</p>
+  {genres.map((genre: string) => (
+    <p class="text-center text-xs">{genre}</p>
+  ))}
+  <!-- <p class="text-center text-xs">{type}</p> -->
+</div>

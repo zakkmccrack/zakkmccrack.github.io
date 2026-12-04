@@ -17,15 +17,15 @@ const posts = Object.values(
       class="min-h-screen w-fit flex flex-col items-center justify-start bg-linear-to-br from-[#171717] to-[#2d2d2d] text-[#f2f2f2] p-4 gap-6 selection:text-black selection:bg-amber-300"
     >
       <div class="flex flex-col items-center gap-2">
-        <p class="text-5xl font-bold tracking-wide flex items-center gap-3">
+        <p class="text-5xl font-bold tracking-wide flex items-center gap-3 font-[MusicTitle]">
           Music
         </p>
       </div>
 
       <div
-        class="w-full text-lg leading-relaxed space-y-4 p-8 backdrop-blur-sm"
+        class="w-full text-2xl leading-relaxed space-y-4 p-8 backdrop-blur-sm font-[MusicBody]"
       >
-        <p class="text-2xl opacity-80 italic">My story with music</p>
+        <p class="text-3xl opacity-80 italic">My story with music</p>
         <p>
           Music has always been my life's companion. The first songs I remember
           listening to, on an old MP3 of my father's, were
@@ -263,3 +263,9 @@ const posts = Object.values(
     </div>
   </Layout>
 </div>
+
+<style>
+  h1,h2,h3{
+    font-family: MusicTitle;
+  }
+</style>
