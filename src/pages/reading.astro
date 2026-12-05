@@ -2,6 +2,10 @@
 import "../styles/global.css";
 import Layout from "../layouts/Layout.astro";
 import Book from "../components/book.astro";
+
+import datas from "./../../src/data/books.json"
+
+import BooksDivs from "../components/BooksDivs.astro";
 ---
 
 <Layout>
@@ -12,16 +16,21 @@ import Book from "../components/book.astro";
       </div>
     </div>
     <div class="text-3xl font-[BooksTitle] text-white">My Top List</div>
-    <div class="flex flex-row flex-wrap justify-around w-fit h-fit border-8 border-l-0 border-r-0 border-amber-950 bg-amber-900 p-2">
+    <div class="flex flex-row flex-wrap justify-around w-fit h-fit p-2">
       <Book
         title="1984"
         img="/images/covers/1984.png"
         quote="Who controls the past controls the future. Who controls the present controls the past."
       />
       <Book
-        title="Fahrenheit 451"
-        img="/images/covers/451.png"
-        quote="There must be something in books, something we can’t imagine, to make a woman stay in a burning house; there must be something there. You don’t stay for nothing"
+        title="Memorie dal sottosuolo"
+        img="/images/covers/memorie_dal_sottosuolo.png"
+        quote="I say let the world go to hell, but I should always have my tea."
+      />
+      <Book
+        title="V per Vendetta"
+        img="/images/covers/vper.png"
+        quote="Equality and Freedom are not luxuries to lightly cast aside. Without them, order cannot long endure before approaching depths beyond imagining"
       />
       <Book
         title="Lo Straniero"
@@ -33,6 +42,13 @@ import Book from "../components/book.astro";
         img="/images/covers/gramsci.png"
         quote="Bisogna ripeterle, invece, bisogna che lo sentiate fino alla nausea"
       />
+    </div>
+    <h1 class="text-5xl text-white"><span class="font-[BooksTitle]">Read for now:</span> {datas.libri.length}</h1>
+
+    <div id="tabDiv" class="grid grid-cols-1 md:grid-cols-3 justify-around">
+      {datas.libri.map(({ title, type, year, author }) => (
+        <BooksDivs title={title} type={type} date={year} author={author} />
+      ))}
     </div>
   </div>
 </Layout>

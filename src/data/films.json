@@ -30,6 +30,13 @@
       "rewatch": 0
     },
     {
+      "title": "Arancia Meccanica",
+      "type": "film",
+      "date": 1972,
+      "genres": ["distopico"],
+      "rewatch": 4
+    },
+    {
       "title": "The Gray Man",
       "type": "film",
       "date": 2022,
@@ -793,6 +800,13 @@
     },
     {
       "title": "Il talento di Mr. Ripley",
+      "type": "film",
+      "date": 1999,
+      "genres": ["thriller", "drammatico"],
+      "rewatch": 1
+    },
+    {
+      "title": "Eyes wide shut",
       "type": "film",
       "date": 1999,
       "genres": ["thriller", "drammatico"],
@@ -3823,6 +3837,20 @@
       "type": "film",
       "date": 2022,
       "genres": ["azione", "commedia", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "V per Vendetta",
+      "type": "film",
+      "date": 1995,
+      "genres": ["azione", "thriller politico"],
+      "rewatch": 8
+    },
+    {
+      "title": "2001 Odissea nello spazio",
+      "type": "film",
+      "date": 1968,
+      "genres": ["fantascienza"],
       "rewatch": 0
     },
     {
