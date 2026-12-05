@@ -6,11 +6,18 @@ const { label, link, category } = Astro.props as {
   category: Category;
 };
 
-type Category = "science" | "photography" | "music" | "reading" | "coding";
+type Category =
+  "science" | "photography" | "music" | "reading" | "coding" | "cinema";
 
 const styles: Record<
   Category,
-  { gradient: string; pattern: string; glow: string; icon: string }
+  {
+    gradient: string;
+    pattern: string;
+    glow: string;
+    icon: string;
+    font: string;
+  }
 > = {
   science: {
     gradient: "from-[#0f0c29] via-[#302b63] to-[#24243e]",
@@ -18,30 +25,31 @@ const styles: Record<
       "bg-[repeating-linear-gradient(90deg,rgba(255,255,255,0.05)_0px,rgba(255,255,255,0.05)_2px,transparent_2px,transparent_6px)]",
     glow: "shadow-[0_0_25px_rgba(80,120,255,0.4)] group-hover:shadow-[0_0_45px_rgba(120,160,255,0.8)]",
     icon: "🌌",
+    font: "font-[BooksTitle]",
   },
-
   photography: {
     gradient: "from-[#000428] to-[#004e92]",
     pattern:
       "bg-[repeating-linear-gradient(90deg,rgba(255,255,255,0.05)_0px,rgba(255,255,255,0.05)_2px,transparent_2px,transparent_6px)]",
     glow: "shadow-[0_0_20px_rgba(255,200,120,0.25)] group-hover:shadow-[0_0_40px_rgba(255,220,160,0.5)]",
     icon: "📸",
+    font: "font-[PhotosTitle]",
   },
-
   music: {
     gradient: "from-[#1f4037] to-[#99f2c8]",
     pattern:
       "bg-[repeating-linear-gradient(90deg,rgba(255,255,255,0.05)_0px,rgba(255,255,255,0.05)_2px,transparent_2px,transparent_6px)]",
     glow: "shadow-[0_0_25px_rgba(255,100,130,0.35)] group-hover:shadow-[0_0_45px_rgba(255,130,160,0.7)]",
     icon: "🎵",
+    font: "font-[MusicTitle]",
   },
-
   reading: {
     gradient: "from-[#4b3f72] via-[#6c567b] to-[#c06c84]",
     pattern:
       "bg-[repeating-linear-gradient(90deg,rgba(255,255,255,0.05)_0px,rgba(255,255,255,0.05)_2px,transparent_2px,transparent_6px)]",
     glow: "shadow-[0_0_25px_rgba(180,120,200,0.3)] group-hover:shadow-[0_0_45px_rgba(220,160,255,0.6)]",
     icon: "📚",
+    font: "font-[BooksTitle]",
   },
   coding: {
     gradient: "from-[#3f7a2e] to-[#000000]",
@@ -49,6 +57,15 @@ const styles: Record<
       "bg-[repeating-linear-gradient(90deg,rgba(255,255,255,0.05)_0px,rgba(255,255,255,0.05)_2px,transparent_2px,transparent_6px)]",
     glow: "shadow-[0_0_25px_rgba(117, 226, 86,0.3)] group-hover:shadow-[0_0_45px_rgba(220,160,255,0.6)]",
     icon: "👨‍💻",
+    font: "font-[Commodore64]",
+  },
+  cinema: {
+    gradient: "from-[#3f7a2e] to-[#000000]",
+    pattern:
+      "bg-[repeating-linear-gradient(90deg,rgba(255,255,255,0.05)_0px,rgba(255,255,255,0.05)_2px,transparent_2px,transparent_6px)]",
+    glow: "shadow-[0_0_25px_rgba(117, 226, 86,0.3)] group-hover:shadow-[0_0_45px_rgba(220,160,255,0.6)]",
+    icon: "📽️",
+    font: "font-[CinemaTitle]",
   },
 };
 
@@ -63,7 +80,7 @@ const style = styles[category] ?? styles.science;
     ${style.pattern}
     backdrop-blur-xl p-6
     transition-all duration-500 hover:-translate-y-1
-    ${style.glow}`}
+    ${style.glow} ${style.font}`}
   >
     <div class="absolute top-4 right-4 text-5xl opacity-30 pointer-events-none">
       {style.icon}
@@ -76,12 +93,8 @@ const style = styles[category] ?? styles.science;
     >
       {label}
     </h2>
-    <div
-      class="flex items-center gap-2 mt-2 text-white/70 group-hover:text-white transition-all"
-    >
-      <span
-        class="opacity-40 group-hover:opacity-100 transition-all translate-x-0 group-hover:translate-x-1"
-      >
+    <div class="flex items-center gap-2 mt-2 text-white/70 group-hover:text-white transition-all">
+      <span class="opacity-40 group-hover:opacity-100 transition-all translate-x-0 group-hover:translate-x-1">
         ↗
       </span>
     </div>
@@ -89,7 +102,6 @@ const style = styles[category] ?? styles.science;
       class="pointer-events-none absolute inset-0 opacity-20
       bg-[linear-gradient(to_bottom,rgba(255,255,255,0.07)_1px,transparent_1px)]
       bg-size-[100%_4px]"
-    >
-    </div>
+    ></div>
   </a>
 </div>

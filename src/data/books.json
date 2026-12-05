@@ -1,0 +1,310 @@
+{
+  "libri": [
+    {
+      "title": "1984",
+      "author": "George Orwell",
+      "type": "romanzo",
+      "year": 1949
+    },
+    {
+      "title": "Fahrenheit 451",
+      "author": "Ray Bradbury",
+      "type": "romanzo",
+      "year": 1953
+    },
+    {
+      "title": "Lo straniero",
+      "author": "Albert Camus",
+      "type": "romanzo",
+      "year": 1942
+    },
+    {
+      "title": "Sono io l'infame",
+      "author": "Path Ato",
+      "type": "romanzo",
+      "year": null
+    },
+    {
+      "title": "Cyrano de Bergerac",
+      "author": "Edmond Rostand",
+      "type": "teatro",
+      "year": 1897
+    },
+    {
+      "title": "Discorso sul metodo",
+      "author": "René Descartes",
+      "type": "saggio",
+      "year": 1637
+    },
+    {
+      "title": "Il metal spiegato ai bambini",
+      "author": "Zakk  Wylde",
+      "type": "saggio",
+      "year": null
+    },
+    {
+      "title": "Doppio sogno",
+      "author": "Arthur Schnitzler",
+      "type": "romanzo",
+      "year": 1926
+    },
+    {
+      "title": "L'orologiaio di Filigree Street",
+      "author": "Natasha Pulley",
+      "type": "romanzo",
+      "year": 2015
+    },
+    {
+      "title": "Manifesto del Partito Comunista",
+      "author": "Karl Marx, Friedrich Engels",
+      "type": "saggio",
+      "year": 1848
+    },
+    {
+      "title": "La strada",
+      "author": "Cormac McCarthy",
+      "type": "romanzo",
+      "year": 2006
+    },
+    {
+      "title": "La morte felice",
+      "author": "Albert Camus",
+      "type": "romanzo",
+      "year": 1971
+    },
+    {
+      "title": "La nausea",
+      "author": "Jean-Paul Sartre",
+      "type": "romanzo",
+      "year": 1938
+    },
+    {
+      "title": "Sepoltura prematura",
+      "author": "Edgar Allan Poe",
+      "type": "racconto",
+      "year": 1844
+    },
+    {
+      "title": "Il fantasma di Canterville",
+      "author": "Oscar Wilde",
+      "type": "racconto",
+      "year": 1887
+    },
+    {
+      "title": "Exit West",
+      "author": "Mohsin Hamid",
+      "type": "romanzo",
+      "year": 2017
+    },
+    {
+      "title": "Odio gli indifferenti",
+      "author": "Antonio Gramsci",
+      "type": "saggio",
+      "year": 1917
+    },
+    {
+      "title": "La casa dei cani fantasma",
+      "author": null,
+      "type": "romanzo",
+      "year": null
+    },
+    {
+      "title": "Paradiso e inferno",
+      "author": "Jón Kalman Stefánsson",
+      "type": "romanzo",
+      "year": 2007
+    },
+    {
+      "title": "L'arte della guerra",
+      "author": "Sun Tzu",
+      "type": "saggio",
+      "year": null
+    },
+    {
+      "title": "La disperata ricerca d'amore di un povero idiota",
+      "author": "Pif",
+      "type": "romanzo",
+      "year": null
+    },
+    {
+      "title": "Bar Sport",
+      "author": "Stefano Benni",
+      "type": "racconto",
+      "year": null
+    },
+    {
+      "title": "Flatlandia",
+      "author": "Edwin A. Abbott",
+      "type": "romanzo",
+      "year": 1884
+    },
+    {
+      "title": "Le otto montagne",
+      "author": "Paolo Cognetti",
+      "type": "romanzo",
+      "year": 2016
+    },
+    {
+      "title": "Memorie dal sottosuolo",
+      "author": "Fëdor Dostoevskij",
+      "type": "romanzo",
+      "year": 1864
+    },
+    {
+      "title": "L'essenza della religione",
+      "author": "Ludwig Feuerbach",
+      "type": "saggio",
+      "year": 1845
+    },
+    {
+      "title": "Storia di un gatto e del topo che diventò suo amico",
+      "author": "Luis Sepúlveda",
+      "type": "romanzo",
+      "year": 1996
+    },
+    {
+      "title": "Lo strano caso del dottor Jekyll e del signor Hyde",
+      "author": "Robert Louis Stevenson",
+      "type": "romanzo",
+      "year": 1886
+    },
+    {
+      "title": "I miei giorni alla libreria Morisaki",
+      "author": "Satoshi Yagisawa",
+      "type": "romanzo",
+      "year": 2010
+    },
+    {
+      "title": "Cinque storie per non dormire",
+      "author": null,
+      "type": "racconto",
+      "year": null
+    },
+    {
+      "title": "L'eterno marito",
+      "author": "Fëdor Dostoevskij",
+      "type": "romanzo",
+      "year": 1870
+    },
+    {
+      "title": "Poems for the Lost Because I'm Lost Too",
+      "author": "Exurb1a",
+      "type": "poesia",
+      "year": null
+    },
+    {
+      "title": "Jujutsu Kaisen",
+      "author": "Gege Akutami",
+      "type": "manga",
+      "year": 2018
+    },
+    {
+      "title": "Akame ga Kill!",
+      "author": "Takahiro (testi), Tetsuya Tashiro (disegni)",
+      "type": "manga",
+      "year": 2010
+    },
+    {
+      "title": "L'attacco dei Giganti",
+      "author": "Hajime Isayama",
+      "type": "manga",
+      "year": 2009
+    },
+    {
+      "title": "Your Name",
+      "author": "Makoto Shinkai",
+      "type": "manga",
+      "year": 2016
+    },
+    {
+      "title": "La profezie dell'armadillo",
+      "author": "Zerocalcare",
+      "type": "fumetto",
+      "year": 2011
+    },
+    {
+      "title": "Quando muori resta a me",
+      "author": "Zerocalcare",
+      "type": "fumetto",
+      "year": 2011
+    },
+    {
+      "title": "Un polpo alla gola",
+      "author": "Zerocalcare",
+      "type": "fumetto",
+      "year": 2011
+    },
+    {
+      "title": "Scheletri",
+      "author": "Zerocalcare",
+      "type": "fumetto",
+      "year": 2011
+    },
+    {
+      "title": "Dimentica il mio nome",
+      "author": "Zerocalcare",
+      "type": "fumetto",
+      "year": 2011
+    },
+    {
+      "title": "Nel nido dei serpenti",
+      "author": "Zerocalcare",
+      "type": "fumetto",
+      "year": 2011
+    },
+    {
+      "title": "Questa notte non sarà breve",
+      "author": "Zerocalcare",
+      "type": "fumetto",
+      "year": 2011
+    },
+    {
+      "title": "Spawn Raccolta 1",
+      "author": "Zerocalcare",
+      "type": "fumetto",
+      "year": 2011
+    },
+    {
+      "title": "Spawn Raccolta 2",
+      "author": "Zerocalcare",
+      "type": "fumetto",
+      "year": 2011
+    },
+    {
+      "title": "Spawn Raccolta 3",
+      "author": "Zerocalcare",
+      "type": "fumetto",
+      "year": 2011
+    },
+    {
+      "title": "Macerie Prime",
+      "author": "Zerocalcare",
+      "type": "fumetto",
+      "year": 2011
+    },
+    {
+      "title": "V per Vendetta",
+      "author": " Alan Moore, David Lloyd",
+      "type": "fumetto",
+      "year": 2011
+    },
+    {
+      "title": "Elogio della follia",
+      "author": "Erasmo da Rotterdam",
+      "type": "saggio",
+      "year": 1511
+    },
+    {
+      "title": "Discorso sulla servitù volontaria",
+      "author": "Étienne de La Boétie",
+      "type": "saggio",
+      "year": 1576
+    },
+    {
+      "title": "Crossover",
+      "author": null,
+      "type": "romanzo",
+      "year": null
+    }
+  ]
+}

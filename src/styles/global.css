@@ -21,3 +21,60 @@
 ::-webkit-scrollbar-thumb:hover {
     background: #555;
 }
+
+/* Register your custom font family and tell the browser where to find it. */
+@font-face {
+  font-family: 'Commodore64';
+  src: url('/fonts/Commodore-Angled-v1.2.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Space';
+  src: url('/fonts/AstroSpace-eZ2Bg.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MusicTitle';
+  src: url('/fonts/CfPunkAttitudeRegular-xwBR.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MusicBody';
+  src: url('/fonts/DreamMusicalRegular-KVlXe.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BooksTitle';
+  src: url('/fonts/CerottaPersonalUseOnly-0vW5d.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'CinemaTitle';
+  src: url('/fonts/CinemaSt-G4Pm.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'PhotosTitle';
+  src: url('/fonts/ShutterPhotographyPersonalUse-zrmZ4.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}

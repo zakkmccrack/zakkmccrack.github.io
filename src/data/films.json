@@ -1,0 +1,4271 @@
+{
+  "film_visti": [
+    {
+      "title": "Forrest Gump",
+      "type": "film",
+      "date": 1994,
+      "genres": ["commedia", "drammatico"],
+      "rewatch": 3
+    },
+    {
+      "title": "La La Land",
+      "type": "film",
+      "date": 1994,
+      "genres": ["musicale", "sentimentale", "commedia", "drammatico"],
+      "rewatch": 6
+    },
+    {
+      "title": "Role Models",
+      "type": "film",
+      "date": 2008,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Una pallottola spuntata",
+      "type": "film",
+      "date": 1988,
+      "genres": ["commedia", "poliziesco"],
+      "note": "versione originale; esiste un reboot del 2025",
+      "rewatch": 0
+    },
+    {
+      "title": "Arancia Meccanica",
+      "type": "film",
+      "date": 1972,
+      "genres": ["distopico"],
+      "rewatch": 4
+    },
+    {
+      "title": "The Gray Man",
+      "type": "film",
+      "date": 2022,
+      "genres": ["azione", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Men in Black",
+      "type": "film",
+      "date": 1997,
+      "genres": ["fantascienza", "commedia", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "Men in Black II",
+      "type": "film",
+      "date": 2002,
+      "genres": ["fantascienza", "commedia", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "Piramide di paura",
+      "type": "film",
+      "date": 1985,
+      "genres": ["avventura", "mistero"],
+      "rewatch": 0
+    },
+    {
+      "title": "Inception",
+      "type": "film",
+      "date": 2010,
+      "genres": ["fantascienza", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Sherlock Holmes",
+      "type": "film",
+      "date": 2009,
+      "genres": ["azione", "mistero"],
+      "rewatch": 0
+    },
+    {
+      "title": "Sherlock Holmes - Gioco di ombre",
+      "type": "film",
+      "date": 2011,
+      "genres": ["azione", "mistero"],
+      "rewatch": 0
+    },
+    {
+      "title": "Le amiche della sposa",
+      "type": "film",
+      "date": 2011,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Pain & Gain",
+      "type": "film",
+      "date": 2013,
+      "genres": ["commedia", "crime"],
+      "rewatch": 0
+    },
+    {
+      "title": "Asteroid City",
+      "type": "film",
+      "date": 2023,
+      "genres": ["commedia", "drammatico", "fantascienza"],
+      "rewatch": 0
+    },
+    {
+      "title": "Risvegli",
+      "type": "film",
+      "date": 1990,
+      "genres": ["drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "E.T. l'extra-terrestre",
+      "type": "film",
+      "date": 1982,
+      "genres": ["fantascienza", "avventura"],
+      "rewatch": 3
+    },
+    {
+      "title": "Fidanzata in affitto",
+      "type": "film",
+      "date": 2023,
+      "genres": ["commedia", "sentimentale"],
+      "rewatch": 0
+    },
+    {
+      "title": "Chi ha incastrato Roger Rabbit",
+      "type": "film",
+      "date": 1988,
+      "genres": ["animazione", "commedia", "giallo"],
+      "rewatch": 2
+    },
+    {
+      "title": "The Big Bang Theory",
+      "type": "serie",
+      "date": 2007,
+      "genres": ["commedia"],
+      "note": "serie completa",
+      "rewatch": 1
+    },
+    {
+      "title": "Elite",
+      "type": "serie",
+      "date": 2018,
+      "genres": ["drammatico", "thriller", "teen"],
+      "rewatch": 0
+    },
+    {
+      "title": "Mia moglie per finta",
+      "type": "film",
+      "date": 2011,
+      "genres": ["commedia", "sentimentale"],
+      "rewatch": 0
+    },
+    {
+      "title": "Ti amo imbecille",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "Il ragazzo e l'airone",
+      "type": "film",
+      "date": 2023,
+      "genres": ["animazione", "fantasy"],
+      "rewatch": 0
+    },
+    {
+      "title": "Il club dei delitti del giovedì",
+      "type": "film",
+      "date": 2025,
+      "genres": ["giallo", "commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "All Day and a Night",
+      "type": "film",
+      "date": 2018,
+      "genres": ["drammatico", "crime"],
+      "rewatch": 0
+    },
+    {
+      "title": "Lo stagista inaspettato",
+      "type": "film",
+      "date": 2015,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Stranger Things",
+      "type": "serie",
+      "date": 2016,
+      "genres": ["fantascienza", "horror", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Get Rich or Die Tryin'",
+      "type": "film",
+      "date": 2005,
+      "genres": ["drammatico", "crime", "musicale"],
+      "rewatch": 0
+    },
+    {
+      "title": "La scoperta",
+      "type": "film",
+      "date": 2017,
+      "genres": ["fantascienza", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Game Night",
+      "type": "film",
+      "date": 2018,
+      "genres": ["commedia", "giallo"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Voyeurs",
+      "type": "film",
+      "date": 2021,
+      "genres": ["thriller", "erotico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Veronica",
+      "type": "film",
+      "date": 2017,
+      "genres": ["horror"],
+      "rewatch": 0
+    },
+    {
+      "title": "Il ricco, il povero e il maggiordomo",
+      "type": "film",
+      "date": 2014,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Shrooms - Trip senza ritorno",
+      "type": "film",
+      "date": 2007,
+      "genres": ["horror"],
+      "rewatch": 0
+    },
+    {
+      "title": "All My Friends Are Dead",
+      "type": "film",
+      "date": 2020,
+      "genres": ["horror", "commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Gravity",
+      "type": "film",
+      "date": 2013,
+      "genres": ["fantascienza", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Meddler",
+      "type": "film",
+      "date": 2015,
+      "genres": ["commedia", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "6 Underground",
+      "type": "film",
+      "date": 2019,
+      "genres": ["azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "Black Mirror",
+      "type": "serie",
+      "date": 2011,
+      "genres": ["fantascienza", "antologico", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Il grande giorno",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "1922",
+      "type": "film",
+      "date": 2017,
+      "genres": ["horror", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Cloverfield Paradox",
+      "type": "film",
+      "date": 2018,
+      "genres": ["fantascienza", "horror"],
+      "rewatch": 0
+    },
+    {
+      "title": "Gotham",
+      "type": "serie",
+      "date": 2014,
+      "genres": ["crime", "fantasy", "supereroi"],
+      "rewatch": 1
+    },
+    {
+      "title": "Diamanti di sangue",
+      "type": "film",
+      "date": 2006,
+      "genres": ["drammatico", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Boy Girl - Questione di sesso",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "Un padre",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "Knock Knock",
+      "type": "film",
+      "date": 2015,
+      "genres": ["thriller", "horror"],
+      "rewatch": 0
+    },
+    {
+      "title": "Diario di una schiappa",
+      "type": "film",
+      "date": 2010,
+      "genres": ["commedia", "famiglia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Diario di una schiappa 2",
+      "type": "film",
+      "date": 2011,
+      "genres": ["commedia", "famiglia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Harry ti presento Sally",
+      "type": "film",
+      "date": 1989,
+      "genres": ["commedia", "sentimentale"],
+      "rewatch": 1
+    },
+    {
+      "title": "Coyote vs. Acme",
+      "type": "film",
+      "date": 2026,
+      "genres": ["animazione", "commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Superman",
+      "type": "film",
+      "date": 2025,
+      "genres": ["supereroi", "azione", "fantascienza"],
+      "rewatch": 0
+    },
+    {
+      "title": "Your Name",
+      "type": "film",
+      "date": 2016,
+      "genres": ["animazione", "sentimentale", "fantasy"],
+      "rewatch": 6
+    },
+    {
+      "title": "Ultras",
+      "type": "film",
+      "date": 2020,
+      "genres": ["drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Scooby-Doo",
+      "type": "film",
+      "date": 2002,
+      "genres": ["commedia", "avventura", "famiglia"],
+      "rewatch": 4
+    },
+    {
+      "title": "Slender Man",
+      "type": "film",
+      "date": 2018,
+      "genres": ["horror"],
+      "note": "presente due volte nella lista originale",
+      "rewatch": 0
+    },
+    {
+      "title": "Oscure presenze",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "Come Play",
+      "type": "film",
+      "date": 2020,
+      "genres": ["horror"],
+      "rewatch": 0
+    },
+    {
+      "title": "Io sto con gli ippopotami",
+      "type": "film",
+      "date": 1979,
+      "genres": ["commedia", "azione"],
+      "rewatch": 1
+    },
+    {
+      "title": "American Murder: The Family Next Door",
+      "type": "film",
+      "date": 2020,
+      "genres": ["documentario", "true crime"],
+      "rewatch": 0
+    },
+    {
+      "title": "Nati con la camicia",
+      "type": "film",
+      "date": 1983,
+      "genres": ["commedia", "azione"],
+      "rewatch": 2
+    },
+    {
+      "title": "Altrimenti ci arrabbiamo",
+      "type": "film",
+      "date": 1974,
+      "genres": ["commedia", "azione"],
+      "rewatch": 6
+    },
+    {
+      "title": "Come un tuono",
+      "type": "film",
+      "date": 2012,
+      "genres": ["drammatico", "crime"],
+      "rewatch": 0
+    },
+    {
+      "title": "I due superpiedi quasi piatti",
+      "type": "film",
+      "date": 1977,
+      "genres": ["commedia", "azione"],
+      "note": "presente due volte nella lista originale",
+      "rewatch": 5
+    },
+    {
+      "title": "Lucy",
+      "type": "film",
+      "date": 2014,
+      "genres": ["fantascienza", "azione"],
+      "rewatch": 1
+    },
+    {
+      "title": "Lo chiamavano Trinità",
+      "type": "film",
+      "date": 1970,
+      "genres": ["western", "commedia"],
+      "rewatch": 3
+    },
+    {
+      "title": "Continuavano a chiamarlo Trinità",
+      "type": "film",
+      "date": 1971,
+      "genres": ["western", "commedia"],
+      "rewatch": 3
+    },
+    {
+      "title": "Eli",
+      "type": "film",
+      "date": 2019,
+      "genres": ["horror"],
+      "rewatch": 0
+    },
+    {
+      "title": "Ready Player One",
+      "type": "film",
+      "date": 2018,
+      "genres": ["fantascienza", "avventura"],
+      "rewatch": 2
+    },
+    {
+      "title": "La teoria del tutto",
+      "type": "film",
+      "date": 2014,
+      "genres": ["biografico", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Sherlock",
+      "type": "serie",
+      "date": 2010,
+      "genres": ["giallo", "drammatico"],
+      "rewatch": 2
+    },
+    {
+      "title": "Prova a prendermi",
+      "type": "film",
+      "date": 2002,
+      "genres": ["biografico", "commedia", "crime"],
+      "rewatch": 1
+    },
+    {
+      "title": "Sognando il ring",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "Enola Holmes",
+      "type": "film",
+      "date": 2020,
+      "genres": ["giallo", "avventura"],
+      "rewatch": 0
+    },
+    {
+      "title": "Enola Holmes 3",
+      "type": "film",
+      "date": 2026,
+      "genres": ["giallo", "avventura"],
+      "rewatch": 0
+    },
+    {
+      "title": "La notte del giudizio",
+      "type": "film",
+      "date": 2013,
+      "genres": ["horror", "thriller", "fantascienza"],
+      "rewatch": 0
+    },
+    {
+      "title": "Anarchia - La notte del giudizio",
+      "type": "film",
+      "date": 2014,
+      "genres": ["horror", "thriller", "fantascienza"],
+      "rewatch": 0
+    },
+    {
+      "title": "Come vendere droga online (in fretta)",
+      "type": "serie",
+      "date": 2019,
+      "genres": ["commedia", "crime"],
+      "rewatch": 0
+    },
+    {
+      "title": "Come un gatto in tangenziale",
+      "type": "film",
+      "date": 2017,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Truman Show",
+      "type": "film",
+      "date": 1998,
+      "genres": ["drammatico", "fantascienza", "commedia"],
+      "rewatch": 5
+    },
+    {
+      "title": "Yes Man",
+      "type": "film",
+      "date": 2008,
+      "genres": ["commedia"],
+      "rewatch": 2
+    },
+    {
+      "title": "The Visit",
+      "type": "film",
+      "date": 2015,
+      "genres": ["horror", "thriller"],
+      "note": "presente tre volte nella lista originale",
+      "rewatch": 0
+    },
+    {
+      "title": "The Babysitter",
+      "type": "film",
+      "date": 2017,
+      "genres": ["horror", "commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "La casa inquietante",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "Apostolo",
+      "type": "film",
+      "date": 2018,
+      "genres": ["horror", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Baby Driver",
+      "type": "film",
+      "date": 2017,
+      "genres": ["azione", "crime"],
+      "rewatch": 1
+    },
+    {
+      "title": "Venerdì 13",
+      "type": "film",
+      "date": 1980,
+      "genres": ["horror", "slasher"],
+      "rewatch": 0
+    },
+    {
+      "title": "Hush",
+      "type": "film",
+      "date": 2016,
+      "genres": ["horror", "thriller"],
+      "note": "presente due volte nella lista originale",
+      "rewatch": 0
+    },
+    {
+      "title": "That's My Boy",
+      "type": "film",
+      "date": 2012,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Blade Runner",
+      "type": "film",
+      "date": 1982,
+      "genres": ["fantascienza", "noir"],
+      "rewatch": 1
+    },
+    {
+      "title": "Hostel",
+      "type": "film",
+      "date": 2005,
+      "genres": ["horror", "splatter"],
+      "rewatch": 0
+    },
+    {
+      "title": "Scrivimi ancora",
+      "type": "film",
+      "date": 2014,
+      "genres": ["sentimentale", "commedia"],
+      "note": "presente due volte nella lista originale",
+      "rewatch": 0
+    },
+    {
+      "title": "Area 51",
+      "type": "film",
+      "date": 2015,
+      "genres": ["horror", "fantascienza", "found footage"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Strangers",
+      "type": "film",
+      "date": 2008,
+      "genres": ["horror", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Il gioco di Gerald",
+      "type": "film",
+      "date": 2017,
+      "genres": ["horror", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Terrorizzati",
+      "type": "film",
+      "date": 2017,
+      "genres": ["horror"],
+      "rewatch": 0
+    },
+    {
+      "title": "Scemo e più scemo",
+      "type": "film",
+      "date": 1994,
+      "genres": ["commedia"],
+      "rewatch": 1
+    },
+    {
+      "title": "Scemo e più scemo 2",
+      "type": "film",
+      "date": 2014,
+      "genres": ["commedia"],
+      "rewatch": 1
+    },
+    {
+      "title": "Il principe cerca moglie",
+      "type": "film",
+      "date": 1988,
+      "genres": ["commedia", "sentimentale"],
+      "rewatch": 0
+    },
+    {
+      "title": "Il principe cerca figlio",
+      "type": "film",
+      "date": 2021,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Spider-Man: Far From Home",
+      "type": "film",
+      "date": 2019,
+      "genres": ["supereroi", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "Spider-Man",
+      "type": "film",
+      "date": 2002,
+      "genres": ["supereroi", "azione"],
+      "rewatch": 4
+    },
+    {
+      "title": "Spider-Man 2",
+      "type": "film",
+      "date": 2004,
+      "genres": ["supereroi", "azione"],
+      "rewatch": 4
+    },
+    {
+      "title": "Spider-Man 3",
+      "type": "film",
+      "date": 2007,
+      "genres": ["supereroi", "azione"],
+      "rewatch": 4
+    },
+    {
+      "title": "Spider-Man: Homecoming",
+      "type": "film",
+      "date": 2017,
+      "genres": ["supereroi", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "Terminator",
+      "type": "film",
+      "date": 1984,
+      "genres": ["fantascienza", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Amazing Spider-Man",
+      "type": "film",
+      "date": 2012,
+      "genres": ["supereroi", "azione"],
+      "rewatch": 1
+    },
+    {
+      "title": "The Amazing Spider-Man 2",
+      "type": "film",
+      "date": 2014,
+      "genres": ["supereroi", "azione"],
+      "rewatch": 1
+    },
+    {
+      "title": "Venom",
+      "type": "film",
+      "date": 2018,
+      "genres": ["supereroi", "azione", "fantascienza"],
+      "rewatch": 0
+    },
+    {
+      "title": "Jumanji",
+      "type": "film",
+      "date": 1995,
+      "genres": ["avventura", "fantasy", "famiglia"],
+      "rewatch": 2
+    },
+    {
+      "title": "Sex Education",
+      "type": "serie",
+      "date": 2019,
+      "genres": ["commedia", "drammatico", "teen"],
+      "rewatch": 0
+    },
+    {
+      "title": "Il rituale",
+      "type": "film",
+      "date": 2017,
+      "genres": ["horror"],
+      "rewatch": 0
+    },
+    {
+      "title": "Il talento di Mr. Ripley",
+      "type": "film",
+      "date": 1999,
+      "genres": ["thriller", "drammatico"],
+      "rewatch": 1
+    },
+    {
+      "title": "Eyes wide shut",
+      "type": "film",
+      "date": 1999,
+      "genres": ["thriller", "drammatico"],
+      "rewatch": 1
+    },
+    {
+      "title": "Space Jam",
+      "type": "film",
+      "date": 1996,
+      "genres": ["animazione", "commedia", "sport"],
+      "rewatch": 5
+    },
+    {
+      "title": "Space Jam: New Legacy",
+      "type": "film",
+      "date": 2021,
+      "genres": ["animazione", "commedia", "sport"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Mule",
+      "type": "film",
+      "date": 2018,
+      "genres": ["drammatico", "crime"],
+      "rewatch": 0
+    },
+    {
+      "title": "Gran Torino",
+      "type": "film",
+      "date": 2008,
+      "genres": ["drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Social Network",
+      "type": "film",
+      "date": 2010,
+      "genres": ["biografico", "drammatico"],
+      "rewatch": 1
+    },
+    {
+      "title": "BoJack Horseman",
+      "type": "serie",
+      "date": 2014,
+      "genres": ["animazione", "commedia", "drammatico"],
+      "rewatch": 3
+    },
+    {
+      "title": "Bubble",
+      "type": "anime",
+      "date": 2022,
+      "genres": ["animazione", "fantasy", "sentimentale"],
+      "rewatch": 0
+    },
+    {
+      "title": "Il ragazzo che catturò il vento",
+      "type": "film",
+      "date": 2019,
+      "genres": ["drammatico", "biografico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Humandroid",
+      "type": "film",
+      "date": 2015,
+      "genres": ["fantascienza", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "Ghostbusters",
+      "type": "film",
+      "date": 1984,
+      "genres": ["commedia", "fantascienza", "fantasy"],
+      "rewatch": 2
+    },
+    {
+      "title": "Ghostbusters II",
+      "type": "film",
+      "date": 1989,
+      "genres": ["commedia", "fantascienza", "fantasy"],
+      "rewatch": 2
+    },
+    {
+      "title": "Due sballati al college",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "Cambia la tua vita con un click",
+      "type": "film",
+      "date": 2006,
+      "genres": ["commedia", "fantasy"],
+      "rewatch": 2
+    },
+    {
+      "title": "Edge of Tomorrow",
+      "type": "film",
+      "date": 2014,
+      "genres": ["fantascienza", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "Il dittatore",
+      "type": "film",
+      "date": 2012,
+      "genres": ["commedia"],
+      "rewatch": 3
+    },
+    {
+      "title": "Scuola di polizia",
+      "type": "film",
+      "date": 1984,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Il Grinch",
+      "type": "film",
+      "date": null,
+      "genres": ["commedia", "famiglia"],
+      "note": "non so se intendi quello del 2000 o l'animato del 2018",
+      "rewatch": 0
+    },
+    {
+      "title": "Lo Hobbit - Un viaggio inaspettato",
+      "type": "film",
+      "date": 2012,
+      "genres": ["fantasy", "avventura"],
+      "rewatch": 5
+    },
+    {
+      "title": "Lo Hobbit - La desolazione di Smaug",
+      "type": "film",
+      "date": 2013,
+      "genres": ["fantasy", "avventura"],
+      "rewatch": 5
+    },
+    {
+      "title": "Lo Hobbit - La battaglia delle cinque armate",
+      "type": "film",
+      "date": 2014,
+      "genres": ["fantasy", "avventura"],
+      "rewatch": 5
+    },
+    {
+      "title": "Il Signore degli Anelli - La compagnia dell'anello",
+      "type": "film",
+      "date": 2001,
+      "genres": ["fantasy", "avventura"],
+      "rewatch": 6
+    },
+    {
+      "title": "Il Signore degli Anelli - Le due torri",
+      "type": "film",
+      "date": 2002,
+      "genres": ["fantasy", "avventura"],
+      "rewatch": 6
+    },
+    {
+      "title": "Il Signore degli Anelli - Il ritorno del re",
+      "type": "film",
+      "date": 2003,
+      "genres": ["fantasy", "avventura"],
+      "rewatch": 6
+    },
+    {
+      "title": "Harry Potter e la pietra filosofale",
+      "type": "film",
+      "date": 2001,
+      "genres": ["fantasy", "avventura", "famiglia"],
+      "rewatch": 5
+    },
+    {
+      "title": "Harry Potter e la camera dei segreti",
+      "type": "film",
+      "date": 2002,
+      "genres": ["fantasy", "avventura", "famiglia"],
+      "rewatch": 5
+    },
+    {
+      "title": "Harry Potter e il prigioniero di Azkaban",
+      "type": "film",
+      "date": 2004,
+      "genres": ["fantasy", "avventura"],
+      "rewatch": 5
+    },
+    {
+      "title": "Harry Potter e il calice di fuoco",
+      "type": "film",
+      "date": 2005,
+      "genres": ["fantasy", "avventura"],
+      "rewatch": 5
+    },
+    {
+      "title": "Harry Potter e l'Ordine della Fenice",
+      "type": "film",
+      "date": 2007,
+      "genres": ["fantasy", "avventura"],
+      "rewatch": 5
+    },
+    {
+      "title": "Harry Potter e il principe mezzosangue",
+      "type": "film",
+      "date": 2009,
+      "genres": ["fantasy", "avventura"],
+      "rewatch": 5
+    },
+    {
+      "title": "Harry Potter e i doni della morte - Parte 1",
+      "type": "film",
+      "date": 2010,
+      "genres": ["fantasy", "avventura"],
+      "note": "",
+      "rewatch": 5
+    },
+    {
+      "title": "Harry Potter e i doni della morte - Parte 2",
+      "type": "film",
+      "date": 2010,
+      "genres": ["fantasy", "avventura"],
+      "note": "",
+      "rewatch": 5
+    },
+    {
+      "title": "Ghost Movie",
+      "type": "film",
+      "date": 2013,
+      "genres": ["commedia", "horror", "parodia"],
+      "note": "titolo originale A Haunted House",
+      "rewatch": 0
+    },
+    {
+      "title": "Ghost Movie 2",
+      "type": "film",
+      "date": 2014,
+      "genres": ["commedia", "horror", "parodia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Norbit",
+      "type": "film",
+      "date": 2007,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Sei gemelli",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "Non ci resta che piangere",
+      "type": "film",
+      "date": 1984,
+      "genres": ["commedia"],
+      "rewatch": 5
+    },
+    {
+      "title": "Ricomincio da nudo",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "note": "titolo non riconosciuto, forse Ricomincio da tre (1981)?",
+      "rewatch": 1
+    },
+    {
+      "title": "Come ti rovino le vacanze",
+      "type": "film",
+      "date": 2015,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Devil",
+      "type": "film",
+      "date": 2010,
+      "genres": ["horror", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Il buco",
+      "type": "film",
+      "date": 2019,
+      "genres": ["fantascienza", "horror", "thriller"],
+      "note": "assunto The Platform; da verificare",
+      "rewatch": 0
+    },
+    {
+      "title": "Sette anime",
+      "type": "film",
+      "date": 2008,
+      "genres": ["drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Ace Ventura - L'acchiappanimali",
+      "type": "film",
+      "date": 1994,
+      "genres": ["commedia"],
+      "rewatch": 1
+    },
+    {
+      "title": "Ace Ventura - Missione Africa",
+      "type": "film",
+      "date": 1995,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Ace Ventura Jr.",
+      "type": "film",
+      "date": 2009,
+      "genres": ["commedia"],
+      "note": "assunto come 'Ace Ventura 3'; da verificare",
+      "rewatch": 0
+    },
+    {
+      "title": "Il processo ai Chicago 7",
+      "type": "film",
+      "date": 2020,
+      "genres": ["drammatico", "storico"],
+      "rewatch": 0
+    },
+    {
+      "title": "8 Mile",
+      "type": "film",
+      "date": 2002,
+      "genres": ["drammatico", "musicale"],
+      "rewatch": 1
+    },
+    {
+      "title": "Mr. Nobody",
+      "type": "film",
+      "date": 2009,
+      "genres": ["fantascienza", "drammatico"],
+      "rewatch": 2
+    },
+    {
+      "title": "Mars Attacks!",
+      "type": "film",
+      "date": 1996,
+      "genres": ["fantascienza", "commedia"],
+      "rewatch": 2
+    },
+    {
+      "title": "Mr. Robot",
+      "type": "serie",
+      "date": 2015,
+      "genres": ["thriller", "drammatico", "crime"],
+      "rewatch": 1
+    },
+    {
+      "title": "La grande scommessa",
+      "type": "film",
+      "date": 2015,
+      "genres": ["biografico", "drammatico", "commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Training Day",
+      "type": "film",
+      "date": 2001,
+      "genres": ["crime", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Quo vado?",
+      "type": "film",
+      "date": 2016,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Coach Carter",
+      "type": "film",
+      "date": 2005,
+      "genres": ["drammatico", "sport"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Silence",
+      "type": "film",
+      "date": 2019,
+      "genres": ["horror", "thriller"],
+      "note": "presente due volte nella lista originale",
+      "rewatch": 0
+    },
+    {
+      "title": "Ritorno al futuro",
+      "type": "film",
+      "date": 1985,
+      "genres": ["fantascienza", "commedia", "avventura"],
+      "rewatch": 3
+    },
+    {
+      "title": "Ritorno al futuro - Parte II",
+      "type": "film",
+      "date": 1989,
+      "genres": ["fantascienza", "commedia", "avventura"],
+      "rewatch": 3
+    },
+    {
+      "title": "Ritorno al futuro - Parte III",
+      "type": "film",
+      "date": 1990,
+      "genres": ["fantascienza", "commedia", "western"],
+      "rewatch": 3
+    },
+    {
+      "title": "Shrek",
+      "type": "film",
+      "date": 2001,
+      "genres": ["animazione", "commedia", "fantasy"],
+      "rewatch": 5
+    },
+    {
+      "title": "Shrek 2",
+      "type": "film",
+      "date": 2004,
+      "genres": ["animazione", "commedia", "fantasy"],
+      "rewatch": 1
+    },
+    {
+      "title": "Shrek terzo",
+      "type": "film",
+      "date": 2007,
+      "genres": ["animazione", "commedia", "fantasy"],
+      "rewatch": 1
+    },
+    {
+      "title": "Shrek e vissero felici e contenti",
+      "type": "film",
+      "date": 2010,
+      "genres": ["animazione", "commedia", "fantasy"],
+      "rewatch": 0
+    },
+    {
+      "title": "Hungover Games",
+      "type": "film",
+      "date": 2014,
+      "genres": ["commedia", "parodia"],
+      "rewatch": 1
+    },
+    {
+      "title": "Annabelle",
+      "type": "film",
+      "date": 2014,
+      "genres": ["horror"],
+      "rewatch": 1
+    },
+    {
+      "title": "Annabelle 2: Creation",
+      "type": "film",
+      "date": 2017,
+      "genres": ["horror"],
+      "rewatch": 0
+    },
+    {
+      "title": "Ghost Ship",
+      "type": "film",
+      "date": 2002,
+      "genres": ["horror"],
+      "rewatch": 0
+    },
+    {
+      "title": "Sette anni in Tibet",
+      "type": "film",
+      "date": 1997,
+      "genres": ["biografico", "avventura", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Eurotrip",
+      "type": "film",
+      "date": 2004,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Fast & Furious - Solo parti originali",
+      "type": "film",
+      "date": 2001,
+      "genres": ["azione", "crime"],
+      "note": "titolo italiano 'The Fast and the Furious'",
+      "rewatch": 4
+    },
+    {
+      "title": "2 Fast 2 Furious",
+      "type": "film",
+      "date": 2003,
+      "genres": ["azione", "crime"],
+      "rewatch": 4
+    },
+    {
+      "title": "Fast & Furious: Tokyo Drift",
+      "type": "film",
+      "date": 2006,
+      "genres": ["azione", "crime"],
+      "rewatch": 6
+    },
+    {
+      "title": "Fast & Furious - Solo parti originali (4)",
+      "type": "film",
+      "date": 2009,
+      "genres": ["azione", "crime"],
+      "note": "quarto capitolo",
+      "rewatch": 0
+    },
+    {
+      "title": "Fast & Furious 5",
+      "type": "film",
+      "date": 2011,
+      "genres": ["azione", "crime"],
+      "rewatch": 0
+    },
+    {
+      "title": "Fast & Furious 6",
+      "type": "film",
+      "date": 2013,
+      "genres": ["azione", "crime"],
+      "rewatch": 0
+    },
+    {
+      "title": "Furious 7",
+      "type": "film",
+      "date": 2015,
+      "genres": ["azione", "crime"],
+      "rewatch": 0
+    },
+    {
+      "title": "Fast & Furious 8",
+      "type": "film",
+      "date": 2017,
+      "genres": ["azione", "crime"],
+      "rewatch": 0
+    },
+    {
+      "title": "Pirati dei Caraibi - La maledizione della prima luna",
+      "type": "film",
+      "date": 2003,
+      "genres": ["avventura", "fantasy"],
+      "rewatch": 2
+    },
+    {
+      "title": "Pirati dei Caraibi - La maledizione del forziere fantasma",
+      "type": "film",
+      "date": 2006,
+      "genres": ["avventura", "fantasy"],
+      "rewatch": 2
+    },
+    {
+      "title": "Pirati dei Caraibi - Ai confini del mondo",
+      "type": "film",
+      "date": 2007,
+      "genres": ["avventura", "fantasy"],
+      "rewatch": 1
+    },
+    {
+      "title": "Pirati dei Caraibi - Oltre i confini del mare",
+      "type": "film",
+      "date": 2011,
+      "genres": ["avventura", "fantasy"],
+      "rewatch": 1
+    },
+    {
+      "title": "Pirati dei Caraibi - La vendetta di Salazar",
+      "type": "film",
+      "date": 2017,
+      "genres": ["avventura", "fantasy"],
+      "rewatch": 1
+    },
+    {
+      "title": "Tre uomini e una gamba",
+      "type": "film",
+      "date": 1997,
+      "genres": ["commedia"],
+      "rewatch": 4
+    },
+    {
+      "title": "La ragazza della porta accanto",
+      "type": "film",
+      "date": 2004,
+      "genres": ["commedia", "sentimentale"],
+      "rewatch": 0
+    },
+    {
+      "title": "40 anni vergine",
+      "type": "film",
+      "date": 2005,
+      "genres": ["commedia", "sentimentale"],
+      "rewatch": 0
+    },
+    {
+      "title": "Focus - Niente è come sembra",
+      "type": "film",
+      "date": 2015,
+      "genres": ["commedia", "crime", "sentimentale"],
+      "rewatch": 0
+    },
+    {
+      "title": "Hancock",
+      "type": "film",
+      "date": 2008,
+      "genres": ["supereroi", "commedia", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Blind Side",
+      "type": "film",
+      "date": 2009,
+      "genres": ["biografico", "drammatico", "sport"],
+      "rewatch": 0
+    },
+    {
+      "title": "Alla ricerca della felicità",
+      "type": "film",
+      "date": 2006,
+      "genres": ["biografico", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Un giorno di pioggia a New York",
+      "type": "film",
+      "date": 2019,
+      "genres": ["commedia", "sentimentale"],
+      "rewatch": 0
+    },
+    {
+      "title": "Sopravvissuto - The Martian",
+      "type": "film",
+      "date": 2015,
+      "genres": ["fantascienza", "avventura"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Day After Tomorrow",
+      "type": "film",
+      "date": 2004,
+      "genres": ["fantascienza", "catastrofico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Kick-Ass",
+      "type": "film",
+      "date": 2010,
+      "genres": ["supereroi", "azione", "commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Kick-Ass 2",
+      "type": "film",
+      "date": 2013,
+      "genres": ["supereroi", "azione", "commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Nel nome del padre",
+      "type": "film",
+      "date": 1993,
+      "genres": ["drammatico", "biografico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Iron Man",
+      "type": "film",
+      "date": 2008,
+      "genres": ["supereroi", "azione", "fantascienza"],
+      "rewatch": 3
+    },
+    {
+      "title": "Iron Man 2",
+      "type": "film",
+      "date": 2010,
+      "genres": ["supereroi", "azione", "fantascienza"],
+      "rewatch": 0
+    },
+    {
+      "title": "Iron Man 3",
+      "type": "film",
+      "date": 2013,
+      "genres": ["supereroi", "azione", "fantascienza"],
+      "rewatch": 0
+    },
+    {
+      "title": "Thor",
+      "type": "film",
+      "date": 2011,
+      "genres": ["supereroi", "fantasy", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "Thor: The Dark World",
+      "type": "film",
+      "date": 2013,
+      "genres": ["supereroi", "fantasy", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "Deadpool",
+      "type": "film",
+      "date": 2016,
+      "genres": ["supereroi", "azione", "commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Deadpool 2",
+      "type": "film",
+      "date": 2018,
+      "genres": ["supereroi", "azione", "commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Tata Matilda",
+      "type": "film",
+      "date": 2005,
+      "genres": ["commedia", "fantasy", "famiglia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Trainspotting",
+      "type": "film",
+      "date": 1996,
+      "genres": ["drammatico", "crime"],
+      "rewatch": 1
+    },
+    {
+      "title": "Io sono leggenda",
+      "type": "film",
+      "date": 2007,
+      "genres": ["fantascienza", "horror"],
+      "rewatch": 0
+    },
+    {
+      "title": "After Earth",
+      "type": "film",
+      "date": 2013,
+      "genres": ["fantascienza", "avventura"],
+      "rewatch": 0
+    },
+    {
+      "title": "Il cavaliere oscuro",
+      "type": "film",
+      "date": 2008,
+      "genres": ["supereroi", "azione", "crime"],
+      "rewatch": 2
+    },
+    {
+      "title": "Il cavaliere oscuro - Il ritorno",
+      "type": "film",
+      "date": 2012,
+      "genres": ["supereroi", "azione", "crime"],
+      "rewatch": 2
+    },
+    {
+      "title": "Suicide Squad",
+      "type": "film",
+      "date": 2016,
+      "genres": ["supereroi", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "Batman Ninja",
+      "type": "film",
+      "date": 2018,
+      "genres": ["animazione", "supereroi", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "Batman Begins",
+      "type": "film",
+      "date": 2005,
+      "genres": ["supereroi", "azione", "crime"],
+      "rewatch": 0
+    },
+    {
+      "title": "Joker",
+      "type": "film",
+      "date": 2019,
+      "genres": ["drammatico", "thriller", "crime"],
+      "rewatch": 0
+    },
+    {
+      "title": "Cado dalle nubi",
+      "type": "film",
+      "date": 2009,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Tolo Tolo",
+      "type": "film",
+      "date": 2020,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Sole a catinelle",
+      "type": "film",
+      "date": 2013,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Reuma Park",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "La banda dei Babbi Natale",
+      "type": "film",
+      "date": 2010,
+      "genres": ["commedia"],
+      "rewatch": 1
+    },
+    {
+      "title": "Chiedimi se sono felice",
+      "type": "film",
+      "date": 2000,
+      "genres": ["commedia"],
+      "rewatch": 3
+    },
+    {
+      "title": "Tu la conosci Claudia?",
+      "type": "film",
+      "date": 2004,
+      "genres": ["commedia"],
+      "rewatch": 3
+    },
+    {
+      "title": "Il cosmo sul comò",
+      "type": "film",
+      "date": 2008,
+      "genres": ["commedia"],
+      "rewatch": 1
+    },
+    {
+      "title": "American Pie",
+      "type": "film",
+      "date": 1999,
+      "genres": ["commedia", "teen"],
+      "rewatch": 1
+    },
+    {
+      "title": "American Pie 2",
+      "type": "film",
+      "date": 2001,
+      "genres": ["commedia", "teen"],
+      "rewatch": 0
+    },
+    {
+      "title": "American Pie - Nudi alla meta",
+      "type": "film",
+      "date": 2006,
+      "genres": ["commedia", "teen"],
+      "note": "spin-off; anno da verificare",
+      "rewatch": 0
+    },
+    {
+      "title": "American Pie - Il manuale del sesso",
+      "type": "film",
+      "date": 2009,
+      "genres": ["commedia", "teen"],
+      "note": "spin-off; anno da verificare",
+      "rewatch": 0
+    },
+    {
+      "title": "American Pie - Band Camp",
+      "type": "film",
+      "date": 2005,
+      "genres": ["commedia", "teen"],
+      "note": "spin-off",
+      "rewatch": 0
+    },
+    {
+      "title": "American Pie - Il matrimonio",
+      "type": "film",
+      "date": 2003,
+      "genres": ["commedia", "teen"],
+      "rewatch": 0
+    },
+    {
+      "title": "American Pie - Ancora insieme",
+      "type": "film",
+      "date": 2012,
+      "genres": ["commedia", "teen"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Big Kahuna",
+      "type": "film",
+      "date": 1999,
+      "genres": ["drammatico", "commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Grosso guaio a Chinatown",
+      "type": "film",
+      "date": 1986,
+      "genres": ["azione", "commedia", "fantasy"],
+      "rewatch": 0
+    },
+    {
+      "title": "Will Hunting - Genio ribelle",
+      "type": "film",
+      "date": 1997,
+      "genres": ["drammatico"],
+      "rewatch": 2
+    },
+    {
+      "title": "Saw - L'enigmista",
+      "type": "film",
+      "date": 2004,
+      "genres": ["horror", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Saw II",
+      "type": "film",
+      "date": 2005,
+      "genres": ["horror", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Sonic - Il film",
+      "type": "film",
+      "date": 2020,
+      "genres": ["avventura", "commedia", "famiglia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Squid Game",
+      "type": "serie",
+      "date": 2021,
+      "genres": ["thriller", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Piedone lo sbirro",
+      "type": "film",
+      "date": 1973,
+      "genres": ["poliziesco", "commedia", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "Antlers",
+      "type": "film",
+      "date": 2021,
+      "genres": ["horror"],
+      "rewatch": 0
+    },
+    {
+      "title": "Candyman",
+      "type": "film",
+      "date": 2021,
+      "genres": ["horror"],
+      "note": "assunto il film del 2021; esiste anche l'originale del 1992",
+      "rewatch": 0
+    },
+    {
+      "title": "Io, Robot",
+      "type": "film",
+      "date": 2004,
+      "genres": ["fantascienza", "azione"],
+      "rewatch": 1
+    },
+    {
+      "title": "Scream",
+      "type": "film",
+      "date": 1996,
+      "genres": ["horror", "slasher"],
+      "rewatch": 0
+    },
+    {
+      "title": "Spider-Man: No Way Home",
+      "type": "film",
+      "date": 2021,
+      "genres": ["supereroi", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "Strappare lungo i bordi",
+      "type": "serie",
+      "date": 2021,
+      "genres": ["animazione", "commedia", "drammatico"],
+      "note": "presente due volte nella lista originale",
+      "rewatch": 2
+    },
+    {
+      "title": "Mr. & Mrs. Smith",
+      "type": "film",
+      "date": 2005,
+      "genres": ["azione", "commedia", "sentimentale"],
+      "rewatch": 0
+    },
+    {
+      "title": "Johnny English",
+      "type": "film",
+      "date": 2003,
+      "genres": ["commedia", "spionaggio"],
+      "rewatch": 4
+    },
+    {
+      "title": "Johnny English - La rinascita",
+      "type": "film",
+      "date": 2011,
+      "genres": ["commedia", "spionaggio"],
+      "rewatch": 2
+    },
+    {
+      "title": "Johnny English colpisce ancora",
+      "type": "film",
+      "date": 2018,
+      "genres": ["commedia", "spionaggio"],
+      "rewatch": 1
+    },
+    {
+      "title": "Colazione da Tiffany",
+      "type": "film",
+      "date": 1961,
+      "genres": ["commedia", "sentimentale"],
+      "rewatch": 0
+    },
+    {
+      "title": "Captain America - Il primo Vendicatore",
+      "type": "film",
+      "date": 2011,
+      "genres": ["supereroi", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "Captain America: The Winter Soldier",
+      "type": "film",
+      "date": 2014,
+      "genres": ["supereroi", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Avengers",
+      "type": "film",
+      "date": 2012,
+      "genres": ["supereroi", "azione", "fantascienza"],
+      "rewatch": 2
+    },
+    {
+      "title": "Avengers: Age of Ultron",
+      "type": "film",
+      "date": 2015,
+      "genres": ["supereroi", "azione", "fantascienza"],
+      "note": "compare come 'Avengers 2' e come 'Avengers Age of Ultron' nella lista originale",
+      "rewatch": 0
+    },
+    {
+      "title": "Free Guy",
+      "type": "film",
+      "date": 2021,
+      "genres": ["commedia", "fantascienza", "azione"],
+      "rewatch": 1
+    },
+    {
+      "title": "Guardiani della Galassia",
+      "type": "film",
+      "date": 2014,
+      "genres": ["supereroi", "fantascienza", "commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Pitch Perfect",
+      "type": "film",
+      "date": 2012,
+      "genres": ["commedia", "musicale"],
+      "rewatch": 0
+    },
+    {
+      "title": "Ant-Man",
+      "type": "film",
+      "date": 2015,
+      "genres": ["supereroi", "azione", "commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Lo spaccacuori",
+      "type": "film",
+      "date": 2010,
+      "genres": ["commedia", "sentimentale"],
+      "note": "assunto Heartbreaker (L'arnacoeur); da verificare",
+      "rewatch": 0
+    },
+    {
+      "title": "Doctor Strange",
+      "type": "film",
+      "date": 2016,
+      "genres": ["supereroi", "fantasy", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "Non c'è 2 senza 4",
+      "type": "film",
+      "date": 1984,
+      "genres": ["commedia", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "L'onda",
+      "type": "film",
+      "date": 2008,
+      "genres": ["drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Archive 81",
+      "type": "serie",
+      "date": 2022,
+      "genres": ["horror", "mistero"],
+      "rewatch": 0
+    },
+    {
+      "title": "Stardust",
+      "type": "film",
+      "date": 2007,
+      "genres": ["fantasy", "avventura", "commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Metal Lords",
+      "type": "film",
+      "date": 2022,
+      "genres": ["commedia", "musicale", "teen"],
+      "rewatch": 0
+    },
+    {
+      "title": "Land of the Lost",
+      "type": "film",
+      "date": 2009,
+      "genres": ["commedia", "fantascienza", "avventura"],
+      "rewatch": 0
+    },
+    {
+      "title": "Highlander - L'ultimo immortale",
+      "type": "film",
+      "date": 1986,
+      "genres": ["fantasy", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "Troy",
+      "type": "film",
+      "date": 2004,
+      "genres": ["storico", "azione", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Lights Out - Terrore nel buio",
+      "type": "film",
+      "date": 2016,
+      "genres": ["horror"],
+      "rewatch": 0
+    },
+    {
+      "title": "Daredevil",
+      "type": "serie",
+      "date": 2015,
+      "genres": ["supereroi", "azione", "crime"],
+      "note": "assunta la serie Netflix; se intendevi il film è del 2003",
+      "rewatch": 0
+    },
+    {
+      "title": "Se mi lasci ti cancello",
+      "type": "film",
+      "date": 2004,
+      "genres": ["fantascienza", "sentimentale", "drammatico"],
+      "rewatch": 1
+    },
+    {
+      "title": "Non dormire nel bosco stanotte",
+      "type": "film",
+      "date": 2020,
+      "genres": ["horror", "slasher"],
+      "rewatch": 0
+    },
+    {
+      "title": "Un amore di mamma",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "American Psycho",
+      "type": "film",
+      "date": 2000,
+      "genres": ["thriller", "horror", "commedia nera"],
+      "rewatch": 0
+    },
+    {
+      "title": "Sex Movie",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "R.I.P.D. - Poliziotti dall'aldilà",
+      "type": "film",
+      "date": 2013,
+      "genres": ["fantasy", "azione", "commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Macchine mortali",
+      "type": "film",
+      "date": 2018,
+      "genres": ["fantascienza", "avventura", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "L'incredibile storia dell'Isola delle Rose",
+      "type": "film",
+      "date": 2020,
+      "genres": ["commedia", "storico"],
+      "note": "titolo originale in lista: 'l'isola delle rose'",
+      "rewatch": 0
+    },
+    {
+      "title": "Il mistero di Sleepy Hollow",
+      "type": "film",
+      "date": 1999,
+      "genres": ["horror", "fantasy", "mistero"],
+      "rewatch": 0
+    },
+    {
+      "title": "Transcendence",
+      "type": "film",
+      "date": 2014,
+      "genres": ["fantascienza", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Game - Nessuna regola",
+      "type": "film",
+      "date": 1997,
+      "genres": ["thriller", "mistero"],
+      "rewatch": 0
+    },
+    {
+      "title": "Non succede, ma se succede...",
+      "type": "film",
+      "date": 2002,
+      "genres": ["commedia", "sentimentale"],
+      "rewatch": 0
+    },
+    {
+      "title": "Fratellastri a 40 anni",
+      "type": "film",
+      "date": 2008,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Fight Club",
+      "type": "film",
+      "date": 1999,
+      "genres": ["drammatico", "thriller"],
+      "rewatch": 5
+    },
+    {
+      "title": "Fuga sui tacchi a spillo",
+      "type": "film",
+      "date": 2015,
+      "genres": ["commedia", "azione"],
+      "note": "assunto Hot Pursuit; da verificare",
+      "rewatch": 0
+    },
+    {
+      "title": "The Wolf of Wall Street",
+      "type": "film",
+      "date": 2013,
+      "genres": ["biografico", "commedia", "drammatico"],
+      "rewatch": 1
+    },
+    {
+      "title": "Interstellar",
+      "type": "film",
+      "date": 2014,
+      "genres": ["fantascienza", "drammatico"],
+      "rewatch": 4
+    },
+    {
+      "title": "Willy Wonka e la fabbrica di cioccolato",
+      "type": "film",
+      "date": 1971,
+      "genres": ["fantasy", "musicale", "famiglia"],
+      "rewatch": 8
+    },
+    {
+      "title": "La fabbrica di cioccolato",
+      "type": "film",
+      "date": 2005,
+      "genres": ["fantasy", "commedia", "famiglia"],
+      "rewatch": 6
+    },
+    {
+      "title": "The Accountant",
+      "type": "film",
+      "date": 2016,
+      "genres": ["thriller", "azione", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "17 Again - Ritorno al liceo",
+      "type": "film",
+      "date": 2009,
+      "genres": ["commedia", "fantasy"],
+      "rewatch": 1
+    },
+    {
+      "title": "Agente Smart - Casino totale",
+      "type": "film",
+      "date": 2008,
+      "genres": ["commedia", "spionaggio"],
+      "rewatch": 0
+    },
+    {
+      "title": "L'arte di vincere",
+      "type": "film",
+      "date": 2011,
+      "genres": ["biografico", "drammatico", "sport"],
+      "rewatch": 0
+    },
+    {
+      "title": "Shutter Island",
+      "type": "film",
+      "date": 2010,
+      "genres": ["thriller", "mistero"],
+      "rewatch": 0
+    },
+    {
+      "title": "Il miglio verde",
+      "type": "film",
+      "date": 1999,
+      "genres": ["drammatico", "fantasy"],
+      "rewatch": 0
+    },
+    {
+      "title": "Quel nano infame",
+      "type": "film",
+      "date": 2006,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Bugiardo bugiardo",
+      "type": "film",
+      "date": 1997,
+      "genres": ["commedia", "fantasy"],
+      "rewatch": 0
+    },
+    {
+      "title": "Pari e dispari",
+      "type": "film",
+      "date": 1978,
+      "genres": ["commedia", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "Un'altra sporca meta",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "note": "titolo non identificato con certezza",
+      "rewatch": 0
+    },
+    {
+      "title": "Matrimonio a Long Island",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "Hitch - Lui sì che capisce le donne",
+      "type": "film",
+      "date": 2005,
+      "genres": ["commedia", "sentimentale"],
+      "rewatch": 0
+    },
+    {
+      "title": "Strafumati",
+      "type": "film",
+      "date": 2008,
+      "genres": ["commedia", "azione"],
+      "note": "assunto Pineapple Express; da verificare",
+      "rewatch": 0
+    },
+    {
+      "title": "Quei bravi ragazzi",
+      "type": "film",
+      "date": 1990,
+      "genres": ["crime", "biografico", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "White Chicks",
+      "type": "film",
+      "date": 2004,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "3ciento - Chi l'ha duro vince",
+      "type": "film",
+      "date": 2008,
+      "genres": ["commedia", "parodia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Top Gun: Maverick",
+      "type": "film",
+      "date": 2022,
+      "genres": ["azione", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Ti presento i miei",
+      "type": "film",
+      "date": 2000,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Odio l'estate",
+      "type": "film",
+      "date": 2020,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Duri si diventa",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "American Sniper",
+      "type": "film",
+      "date": 2014,
+      "genres": ["biografico", "guerra", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Cambio vita",
+      "type": "film",
+      "date": 2011,
+      "genres": ["commedia", "fantasy"],
+      "note": "assunto The Change-Up; da verificare",
+      "rewatch": 0
+    },
+    {
+      "title": "50 volte il primo bacio",
+      "type": "film",
+      "date": 2004,
+      "genres": ["commedia", "sentimentale"],
+      "rewatch": 0
+    },
+    {
+      "title": "Il grande colpo",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "L'isola delle coppie",
+      "type": "film",
+      "date": 2009,
+      "genres": ["commedia"],
+      "note": "assunto Couples Retreat; da verificare",
+      "rewatch": 0
+    },
+    {
+      "title": "Bastardi senza gloria",
+      "type": "film",
+      "date": 2009,
+      "genres": ["guerra", "drammatico", "azione"],
+      "rewatch": 6
+    },
+    {
+      "title": "Viziati",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "Un tipo imprevedibile",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "Nonno scatenato",
+      "type": "film",
+      "date": 2016,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Limitless",
+      "type": "film",
+      "date": 2011,
+      "genres": ["fantascienza", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Se solo fosse vero",
+      "type": "film",
+      "date": 2005,
+      "genres": ["commedia", "sentimentale", "fantasy"],
+      "rewatch": 0
+    },
+    {
+      "title": "Un weekend da bamboccioni",
+      "type": "film",
+      "date": 2010,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Un weekend da bamboccioni 2",
+      "type": "film",
+      "date": 2013,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Rick and Morty",
+      "type": "serie",
+      "date": 2013,
+      "genres": ["animazione", "commedia", "fantascienza"],
+      "rewatch": 0
+    },
+    {
+      "title": "C'era una volta a... Hollywood",
+      "type": "film",
+      "date": 2019,
+      "genres": ["commedia", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Sandy Wexler",
+      "type": "film",
+      "date": 2017,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Boy",
+      "type": "film",
+      "date": 2016,
+      "genres": ["horror", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Soul",
+      "type": "film",
+      "date": 2020,
+      "genres": ["animazione", "commedia", "fantasy"],
+      "rewatch": 0
+    },
+    {
+      "title": "Il codice Da Vinci",
+      "type": "film",
+      "date": 2006,
+      "genres": ["thriller", "mistero"],
+      "rewatch": 0
+    },
+    {
+      "title": "Lightyear - La vera storia di Buzz",
+      "type": "film",
+      "date": 2022,
+      "genres": ["animazione", "fantascienza", "avventura"],
+      "rewatch": 0
+    },
+    {
+      "title": "L'asilo dei papà",
+      "type": "film",
+      "date": 2003,
+      "genres": ["commedia", "famiglia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Il grande Lebowski",
+      "type": "film",
+      "date": 1998,
+      "genres": ["commedia", "crime"],
+      "rewatch": 3
+    },
+    {
+      "title": "Un'ombra negli occhi",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "Dove la terra trema",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "note": "titolo non identificato; non è La terra trema di Visconti (1948), che ha un altro titolo",
+      "rewatch": 0
+    },
+    {
+      "title": "The Man from Toronto",
+      "type": "film",
+      "date": 2022,
+      "genres": ["azione", "commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Diritto di opporsi",
+      "type": "film",
+      "date": 2019,
+      "genres": ["drammatico", "biografico"],
+      "note": "titolo originale Just Mercy",
+      "rewatch": 0
+    },
+    {
+      "title": "Django Unchained",
+      "type": "film",
+      "date": 2012,
+      "genres": ["western", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Passenger",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "note": "titolo ambiguo; Passengers (2016) è già presente più avanti nella lista originale",
+      "rewatch": 0
+    },
+    {
+      "title": "Awake",
+      "type": "film",
+      "date": 2021,
+      "genres": ["fantascienza", "thriller"],
+      "note": "assunta la versione Netflix; esiste un thriller omonimo del 2007",
+      "rewatch": 0
+    },
+    {
+      "title": "Love, Death & Robots",
+      "type": "serie",
+      "date": 2019,
+      "genres": ["animazione", "fantascienza", "antologico"],
+      "note": "serie completa",
+      "rewatch": 0
+    },
+    {
+      "title": "The Circle",
+      "type": "film",
+      "date": 2017,
+      "genres": ["fantascienza", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Mute",
+      "type": "film",
+      "date": 2018,
+      "genres": ["fantascienza", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Il culto di Chucky",
+      "type": "film",
+      "date": 2017,
+      "genres": ["horror"],
+      "note": "titolo originale in lista: The Cult of Chucky",
+      "rewatch": 0
+    },
+    {
+      "title": "Paradise PD",
+      "type": "serie",
+      "date": 2018,
+      "genres": ["animazione", "commedia"],
+      "note": "titolo in lista: Paradise Police",
+      "rewatch": 0
+    },
+    {
+      "title": "Il segreto di David",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "Shining",
+      "type": "film",
+      "date": 1980,
+      "genres": ["horror", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "La città incantata",
+      "type": "film",
+      "date": 2001,
+      "genres": ["animazione", "fantasy", "avventura"],
+      "rewatch": 0
+    },
+    {
+      "title": "Dietro i suoi occhi",
+      "type": "serie",
+      "date": 2021,
+      "genres": ["thriller", "mistero", "soprannaturale"],
+      "rewatch": 0
+    },
+    {
+      "title": "Unfriended",
+      "type": "film",
+      "date": 2014,
+      "genres": ["horror", "found footage"],
+      "rewatch": 0
+    },
+    {
+      "title": "Il castello errante di Howl",
+      "type": "film",
+      "date": 2004,
+      "genres": ["animazione", "fantasy", "avventura"],
+      "rewatch": 0
+    },
+    {
+      "title": "Sniper - La fine dell'assassino",
+      "type": "film",
+      "date": 2020,
+      "genres": ["azione", "guerra"],
+      "note": "assunto Sniper: Assassin's End; da verificare",
+      "rewatch": 0
+    },
+    {
+      "title": "I racconti di Terramare",
+      "type": "film",
+      "date": 2006,
+      "genres": ["animazione", "fantasy", "avventura"],
+      "rewatch": 0
+    },
+    {
+      "title": "Hustle",
+      "type": "film",
+      "date": 2022,
+      "genres": ["drammatico", "sport"],
+      "rewatch": 0
+    },
+    {
+      "title": "I Came By",
+      "type": "film",
+      "date": 2022,
+      "genres": ["thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Lei",
+      "type": "film",
+      "date": 2013,
+      "genres": ["fantascienza", "sentimentale", "drammatico"],
+      "note": "titolo originale Her",
+      "rewatch": 0
+    },
+    {
+      "title": "Me Time - Un weekend tutto per me",
+      "type": "film",
+      "date": 2022,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Taxi Driver",
+      "type": "film",
+      "date": 1976,
+      "genres": ["drammatico", "thriller", "crime"],
+      "rewatch": 1
+    },
+    {
+      "title": "Blood and Bone",
+      "type": "film",
+      "date": 2009,
+      "genres": ["azione", "arti marziali"],
+      "rewatch": 0
+    },
+    {
+      "title": "Come ti spaccio la famiglia",
+      "type": "film",
+      "date": 2013,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Collateral",
+      "type": "film",
+      "date": 2004,
+      "genres": ["thriller", "crime"],
+      "rewatch": 0
+    },
+    {
+      "title": "Ma",
+      "type": "film",
+      "date": 2019,
+      "genres": ["horror", "thriller"],
+      "raccolta": "Spooktober 2022",
+      "ordine": 1,
+      "rewatch": 0
+    },
+    {
+      "title": "I morti non muoiono",
+      "type": "film",
+      "date": 2019,
+      "genres": ["horror", "commedia"],
+      "raccolta": "Spooktober 2022",
+      "ordine": 2,
+      "rewatch": 0
+    },
+    {
+      "title": "Quarantena",
+      "type": "film",
+      "date": 2008,
+      "genres": ["horror", "found footage"],
+      "raccolta": "Spooktober 2022",
+      "ordine": 3,
+      "rewatch": 0
+    },
+    {
+      "title": "Midsommar - Il villaggio dei dannati",
+      "type": "film",
+      "date": 2019,
+      "genres": ["horror", "drammatico"],
+      "raccolta": "Spooktober 2022",
+      "ordine": 4,
+      "rewatch": 0
+    },
+    {
+      "title": "Old people",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "note": "titolo non identificato con certezza; forse Old (2021)?",
+      "raccolta": "Spooktober 2022",
+      "ordine": 5,
+      "rewatch": 0
+    },
+    {
+      "title": "Liberaci dal male",
+      "type": "film",
+      "date": 2014,
+      "genres": ["horror", "thriller"],
+      "raccolta": "Spooktober 2022",
+      "ordine": 6,
+      "rewatch": 0
+    },
+    {
+      "title": "The Conjuring - L'evocazione",
+      "type": "film",
+      "date": 2013,
+      "genres": ["horror"],
+      "raccolta": "Spooktober 2022",
+      "ordine": 7,
+      "rewatch": 1
+    },
+    {
+      "title": "Brightburn - L'angelo del male",
+      "type": "film",
+      "date": 2019,
+      "genres": ["horror", "supereroi", "fantascienza"],
+      "raccolta": "Spooktober 2022",
+      "ordine": 8,
+      "rewatch": 0
+    },
+    {
+      "title": "Voces",
+      "type": "film",
+      "date": 2020,
+      "genres": ["horror"],
+      "raccolta": "Spooktober 2022",
+      "ordine": 9,
+      "rewatch": 0
+    },
+    {
+      "title": "L'apparenza delle cose",
+      "type": "film",
+      "date": 2021,
+      "genres": ["horror", "drammatico", "mistero"],
+      "note": "assunto Things Heard & Seen; da verificare",
+      "raccolta": "Spooktober 2022",
+      "ordine": 10,
+      "rewatch": 0
+    },
+    {
+      "title": "Prey",
+      "type": "film",
+      "date": 2022,
+      "genres": ["fantascienza", "azione", "horror"],
+      "note": "assunto il film della saga Predator",
+      "raccolta": "Spooktober 2022",
+      "ordine": 11,
+      "rewatch": 0
+    },
+    {
+      "title": "The Conjuring 2 - Il caso Enfield",
+      "type": "film",
+      "date": 2016,
+      "genres": ["horror"],
+      "raccolta": "Spooktober 2022",
+      "ordine": 12,
+      "rewatch": 0
+    },
+    {
+      "title": "Case 39",
+      "type": "film",
+      "date": 2009,
+      "genres": ["horror", "thriller"],
+      "raccolta": "Spooktober 2022",
+      "ordine": 13,
+      "rewatch": 0
+    },
+    {
+      "title": "L'esorcismo di Hannah Grace",
+      "type": "film",
+      "date": 2018,
+      "genres": ["horror"],
+      "raccolta": "Spooktober 2022",
+      "ordine": 14,
+      "rewatch": 1
+    },
+    {
+      "title": "Split",
+      "type": "film",
+      "date": 2016,
+      "genres": ["thriller", "horror"],
+      "raccolta": "Spooktober 2022",
+      "ordine": 15,
+      "rewatch": 0
+    },
+    {
+      "title": "The Nun - La vocazione del male",
+      "type": "film",
+      "date": 2018,
+      "genres": ["horror"],
+      "raccolta": "Spooktober 2022",
+      "ordine": 16,
+      "rewatch": 0
+    },
+    {
+      "title": "Nessuno ne uscirà vivo",
+      "type": "film",
+      "date": 2021,
+      "genres": ["horror", "thriller"],
+      "raccolta": "Spooktober 2022",
+      "ordine": 17,
+      "rewatch": 0
+    },
+    {
+      "title": "C'è qualcuno in casa tua",
+      "type": "film",
+      "date": 2021,
+      "genres": ["horror", "slasher", "teen"],
+      "raccolta": "Spooktober 2022",
+      "ordine": 18,
+      "rewatch": 0
+    },
+    {
+      "title": "Non aprire quella porta",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "note": "ambiguo: 1974, 2013 o 2022",
+      "raccolta": "Spooktober 2022",
+      "ordine": 19,
+      "rewatch": 0
+    },
+    {
+      "title": "Fear Street - Parte 1: 1994",
+      "type": "film",
+      "date": 2021,
+      "genres": ["horror", "slasher", "teen"],
+      "raccolta": "Spooktober 2022",
+      "ordine": 20,
+      "rewatch": 0
+    },
+    {
+      "title": "Fear Street - Parte 2: 1978",
+      "type": "film",
+      "date": 2021,
+      "genres": ["horror", "slasher", "teen"],
+      "raccolta": "Spooktober 2022",
+      "ordine": 21,
+      "rewatch": 0
+    },
+    {
+      "title": "Fear Street - Parte 3: 1666",
+      "type": "film",
+      "date": 2021,
+      "genres": ["horror", "teen"],
+      "raccolta": "Spooktober 2022",
+      "ordine": 22,
+      "rewatch": 0
+    },
+    {
+      "title": "Hellhole",
+      "type": "film",
+      "date": 2019,
+      "genres": ["horror"],
+      "note": "compare anche più avanti nella lista originale",
+      "raccolta": "Spooktober 2022",
+      "ordine": 23,
+      "rewatch": 0
+    },
+    {
+      "title": "Non dormire nel bosco stanotte 2",
+      "type": "film",
+      "date": 2022,
+      "genres": ["horror", "slasher"],
+      "raccolta": "Spooktober 2022",
+      "ordine": 24,
+      "rewatch": 0
+    },
+    {
+      "title": "You Get Me",
+      "type": "film",
+      "date": 2017,
+      "genres": ["thriller", "teen"],
+      "raccolta": "Spooktober 2022",
+      "ordine": 25,
+      "rewatch": 0
+    },
+    {
+      "title": "Niente di nuovo sul fronte occidentale",
+      "type": "film",
+      "date": 2022,
+      "genres": ["guerra", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Enola Holmes 2",
+      "type": "film",
+      "date": 2022,
+      "genres": ["giallo", "avventura"],
+      "rewatch": 0
+    },
+    {
+      "title": "Passengers",
+      "type": "film",
+      "date": 2016,
+      "genres": ["fantascienza", "sentimentale"],
+      "rewatch": 0
+    },
+    {
+      "title": "La ragazza che sapeva troppo",
+      "type": "film",
+      "date": 1963,
+      "genres": ["giallo", "thriller"],
+      "note": "assunto il film di Mario Bava",
+      "rewatch": 0
+    },
+    {
+      "title": "Tonno spiaggiato",
+      "type": "film",
+      "date": 2004,
+      "genres": ["commedia"],
+      "note": "anno da verificare",
+      "rewatch": 0
+    },
+    {
+      "title": "Attack on Titan - L'arco e la freccia cremisi",
+      "type": "anime",
+      "date": 2014,
+      "genres": ["animazione", "azione", "fantasy"],
+      "rewatch": 0
+    },
+    {
+      "title": "Prodigio",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "Un uomo tranquillo",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "Troll",
+      "type": "film",
+      "date": 2022,
+      "genres": ["fantasy", "azione", "avventura"],
+      "note": "assunto il film norvegese",
+      "rewatch": 0
+    },
+    {
+      "title": "Sex Tape - Finiti in rete",
+      "type": "film",
+      "date": 2014,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Babylon",
+      "type": "film",
+      "date": 2022,
+      "genres": ["drammatico", "commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Control Z",
+      "type": "serie",
+      "date": 2020,
+      "genres": ["thriller", "teen", "mistero"],
+      "rewatch": 0
+    },
+    {
+      "title": "Salvate il soldato Ryan",
+      "type": "film",
+      "date": 1998,
+      "genres": ["guerra", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Chloe - Tra seduzione e inganno",
+      "type": "film",
+      "date": 2009,
+      "genres": ["thriller", "erotico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Murder Mystery",
+      "type": "film",
+      "date": 2019,
+      "genres": ["commedia", "giallo"],
+      "rewatch": 0
+    },
+    {
+      "title": "Murder Mystery 2",
+      "type": "film",
+      "date": 2023,
+      "genres": ["commedia", "giallo"],
+      "rewatch": 0
+    },
+    {
+      "title": "John Wick",
+      "type": "film",
+      "date": 2014,
+      "genres": ["azione", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "John Wick - Capitolo 2",
+      "type": "film",
+      "date": 2017,
+      "genres": ["azione", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "John Wick 3 - Parabellum",
+      "type": "film",
+      "date": 2019,
+      "genres": ["azione", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "John Wick 4",
+      "type": "film",
+      "date": 2023,
+      "genres": ["azione", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Una notte da leoni",
+      "type": "film",
+      "date": 2009,
+      "genres": ["commedia"],
+      "rewatch": 3
+    },
+    {
+      "title": "Una notte da leoni 2",
+      "type": "film",
+      "date": 2011,
+      "genres": ["commedia"],
+      "rewatch": 3
+    },
+    {
+      "title": "Una notte da leoni 3",
+      "type": "film",
+      "date": 2013,
+      "genres": ["commedia"],
+      "rewatch": 2
+    },
+    {
+      "title": "Riflessi di paura",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "Super Mario Bros. - Il film",
+      "type": "film",
+      "date": 2023,
+      "genres": ["animazione", "avventura", "commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Bad Teacher - Una cattiva maestra",
+      "type": "film",
+      "date": 2011,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Black Christmas",
+      "type": "film",
+      "date": 2019,
+      "genres": ["horror", "slasher"],
+      "note": "assunta la versione del 2019; esistono anche quelle del 1974 e 2006",
+      "rewatch": 0
+    },
+    {
+      "title": "Weathering with You",
+      "type": "anime",
+      "date": 2019,
+      "genres": ["animazione", "sentimentale", "fantasy"],
+      "rewatch": 1
+    },
+    {
+      "title": "30 minuti o meno",
+      "type": "film",
+      "date": 2011,
+      "genres": ["commedia", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "Cattivi vicini",
+      "type": "film",
+      "date": 2014,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Cattivi vicini 2",
+      "type": "film",
+      "date": 2016,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Un poliziotto ancora in prova",
+      "type": "film",
+      "date": 2016,
+      "genres": ["commedia", "azione"],
+      "note": "assunto Poliziotto in prova 2 (Ride Along 2); da verificare",
+      "rewatch": 0
+    },
+    {
+      "title": "Arrival",
+      "type": "film",
+      "date": 2016,
+      "genres": ["fantascienza", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Se non ti avessi conosciuto",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "Terapia d'urto",
+      "type": "film",
+      "date": 2003,
+      "genres": ["commedia"],
+      "note": "assunto Anger Management",
+      "rewatch": 0
+    },
+    {
+      "title": "Gothika",
+      "type": "film",
+      "date": 2003,
+      "genres": ["horror", "thriller"],
+      "note": "compare due volte nella lista originale (come 'Ghotika' e 'Gothika')",
+      "rewatch": 0
+    },
+    {
+      "title": "La città verrà distrutta all'alba",
+      "type": "film",
+      "date": 2010,
+      "genres": ["horror", "fantascienza"],
+      "note": "assunto il remake del 2010; esiste l'originale del 1973",
+      "rewatch": 0
+    },
+    {
+      "title": "Sazume",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "note": "titolo non identificato",
+      "rewatch": 0
+    },
+    {
+      "title": "Aftermath - Orrori del passato",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "note": "titolo non identificato con certezza",
+      "rewatch": 0
+    },
+    {
+      "title": "Alla fine arriva Polly",
+      "type": "film",
+      "date": 2004,
+      "genres": ["commedia", "sentimentale"],
+      "rewatch": 1
+    },
+    {
+      "title": "Now You See Me - I maghi del crimine",
+      "type": "film",
+      "date": 2013,
+      "genres": ["thriller", "crime", "mistero"],
+      "rewatch": 2
+    },
+    {
+      "title": "Now You See Me 2",
+      "type": "film",
+      "date": 2016,
+      "genres": ["thriller", "crime", "mistero"],
+      "rewatch": 2
+    },
+    {
+      "title": "L'uomo della pioggia",
+      "type": "film",
+      "date": 1988,
+      "genres": ["drammatico"],
+      "note": "assunto Rain Man",
+      "rewatch": 0
+    },
+    {
+      "title": "Without a Paddle",
+      "type": "film",
+      "date": 2004,
+      "genres": ["commedia", "avventura"],
+      "rewatch": 0
+    },
+    {
+      "title": "Amore e altri rimedi",
+      "type": "film",
+      "date": 2010,
+      "genres": ["commedia", "drammatico", "sentimentale"],
+      "note": "titolo in lista: Amore e altri guai (Love & Other Drugs)",
+      "rewatch": 0
+    },
+    {
+      "title": "Questione di tempo",
+      "type": "film",
+      "date": 2013,
+      "genres": ["commedia", "sentimentale", "fantasy"],
+      "rewatch": 0
+    },
+    {
+      "title": "A Quiet Place - Un posto tranquillo",
+      "type": "film",
+      "date": 2018,
+      "genres": ["horror", "fantascienza", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Le pagine della nostra vita",
+      "type": "film",
+      "date": 2004,
+      "genres": ["sentimentale", "drammatico"],
+      "rewatch": 6
+    },
+    {
+      "title": "Closer",
+      "type": "film",
+      "date": 2004,
+      "genres": ["drammatico", "sentimentale"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Client List",
+      "type": "film",
+      "date": 2010,
+      "genres": ["drammatico"],
+      "note": "assunto il film TV; esiste anche la serie del 2012",
+      "rewatch": 0
+    },
+    {
+      "title": "La dura verità",
+      "type": "film",
+      "date": 2009,
+      "genres": ["commedia", "sentimentale"],
+      "rewatch": 0
+    },
+    {
+      "title": "Il lato positivo",
+      "type": "film",
+      "date": 2012,
+      "genres": ["commedia", "drammatico", "sentimentale"],
+      "rewatch": 0
+    },
+    {
+      "title": "L'uomo invisibile",
+      "type": "film",
+      "date": 2020,
+      "genres": ["horror", "thriller", "fantascienza"],
+      "rewatch": 0
+    },
+    {
+      "title": "Quando ho smesso di preoccuparmi e ho cominciato a masturbarmi",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "note": "titolo non identificato",
+      "rewatch": 0
+    },
+    {
+      "title": "Akame ga Kill!",
+      "type": "anime",
+      "date": 2014,
+      "genres": ["animazione", "azione", "fantasy"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Guardian of the Tomb",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "note": "titolo non identificato",
+      "rewatch": 0
+    },
+    {
+      "title": "The Interpreter",
+      "type": "film",
+      "date": 2005,
+      "genres": ["thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Questo mondo non mi renderà cattivo",
+      "type": "serie",
+      "date": 2023,
+      "genres": ["animazione", "commedia", "drammatico"],
+      "rewatch": 1
+    },
+    {
+      "title": "Due Spicci",
+      "type": "serie",
+      "date": 2026,
+      "genres": ["animazione", "commedia", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Instant Family",
+      "type": "film",
+      "date": 2018,
+      "genres": ["commedia", "drammatico", "famiglia"],
+      "rewatch": 0
+    },
+    {
+      "title": "El practicante",
+      "type": "film",
+      "date": 2020,
+      "genres": ["thriller", "azione"],
+      "note": "titolo originale in lista: El praticante; assunto El practicante (Netflix)",
+      "rewatch": 0
+    },
+    {
+      "title": "Dos",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "note": "titolo non identificato",
+      "rewatch": 0
+    },
+    {
+      "title": "Escape Room",
+      "type": "film",
+      "date": 2019,
+      "genres": ["horror", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Insidious",
+      "type": "film",
+      "date": 2010,
+      "genres": ["horror"],
+      "rewatch": 0
+    },
+    {
+      "title": "Insidious 2",
+      "type": "film",
+      "date": 2013,
+      "genres": ["horror"],
+      "rewatch": 0
+    },
+    {
+      "title": "Lo strappacuori",
+      "type": "film",
+      "date": 2010,
+      "genres": ["commedia", "sentimentale"],
+      "note": "probabilmente lo stesso film di 'Lo spaccacuori' (blocco 3); da verificare",
+      "rewatch": 0
+    },
+    {
+      "title": "Bride Wars - La mia migliore nemica",
+      "type": "film",
+      "date": 2009,
+      "genres": ["commedia", "sentimentale"],
+      "rewatch": 0
+    },
+    {
+      "title": "Jumanji - Benvenuti nella giungla",
+      "type": "film",
+      "date": 2017,
+      "genres": ["avventura", "commedia", "fantasy"],
+      "note": "assunto come 'Jumanji 1' di questa parte della lista",
+      "rewatch": 0
+    },
+    {
+      "title": "Jumanji - The Next Level",
+      "type": "film",
+      "date": 2019,
+      "genres": ["avventura", "commedia", "fantasy"],
+      "rewatch": 0
+    },
+    {
+      "title": "La leggenda di Al, John e Jack",
+      "type": "film",
+      "date": 2002,
+      "genres": ["commedia"],
+      "rewatch": 3
+    },
+    {
+      "title": "Il morso del coniglio",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "note": "titolo non identificato",
+      "rewatch": 0
+    },
+    {
+      "title": "Notte brava a Las Vegas",
+      "type": "film",
+      "date": 2008,
+      "genres": ["commedia", "sentimentale"],
+      "rewatch": 0
+    },
+    {
+      "title": "Prigione di vetro",
+      "type": "film",
+      "date": 2001,
+      "genres": ["thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Privilege",
+      "type": "film",
+      "date": 2022,
+      "genres": ["horror", "thriller"],
+      "note": "assunto il film tedesco; da verificare",
+      "rewatch": 0
+    },
+    {
+      "title": "Desperados",
+      "type": "film",
+      "date": 2020,
+      "genres": ["commedia", "sentimentale"],
+      "rewatch": 0
+    },
+    {
+      "title": "Un'occasione da dio",
+      "type": "film",
+      "date": 2015,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "Drive",
+      "type": "film",
+      "date": 2011,
+      "genres": ["azione", "drammatico", "crime"],
+      "rewatch": 4
+    },
+    {
+      "title": "Blade Runner 2049",
+      "type": "film",
+      "date": 2017,
+      "genres": ["fantascienza", "noir"],
+      "note": "in lista: 'Blade runner 2049 ryan'",
+      "rewatch": 1
+    },
+    {
+      "title": "Rush",
+      "type": "film",
+      "date": 2013,
+      "genres": ["biografico", "drammatico", "sport"],
+      "rewatch": 0
+    },
+    {
+      "title": "Number 23",
+      "type": "film",
+      "date": 2007,
+      "genres": ["thriller", "mistero"],
+      "rewatch": 0
+    },
+    {
+      "title": "Paradise",
+      "type": "film",
+      "date": 2023,
+      "genres": ["fantascienza", "thriller"],
+      "note": "assunto il film tedesco Netflix; da verificare",
+      "rewatch": 0
+    },
+    {
+      "title": "Crazy, Stupid, Love",
+      "type": "film",
+      "date": 2011,
+      "genres": ["commedia", "sentimentale"],
+      "rewatch": 2
+    },
+    {
+      "title": "Don't Look Up",
+      "type": "film",
+      "date": 2021,
+      "genres": ["commedia", "fantascienza", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "L'ultimo samurai",
+      "type": "film",
+      "date": 2003,
+      "genres": ["azione", "drammatico", "storico"],
+      "rewatch": 0
+    },
+    {
+      "title": "What Men Want - Quello che gli uomini vogliono",
+      "type": "film",
+      "date": 2019,
+      "genres": ["commedia", "fantasy"],
+      "rewatch": 0
+    },
+    {
+      "title": "Alì",
+      "type": "film",
+      "date": 2001,
+      "genres": ["biografico", "drammatico", "sport"],
+      "rewatch": 0
+    },
+    {
+      "title": "L'erba alta",
+      "type": "film",
+      "date": 2019,
+      "genres": ["horror", "thriller"],
+      "note": "titolo originale In the Tall Grass",
+      "rewatch": 0
+    },
+    {
+      "title": "Il club degli assassini scrittori",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "note": "titolo non identificato",
+      "rewatch": 0
+    },
+    {
+      "title": "Pacific Rim",
+      "type": "film",
+      "date": 2013,
+      "genres": ["fantascienza", "azione"],
+      "rewatch": 1
+    },
+    {
+      "title": "Baki",
+      "type": "anime",
+      "date": 2018,
+      "genres": ["animazione", "azione", "arti marziali"],
+      "note": "in lista: 'Baki 2020'; stagione non determinata",
+      "rewatch": 0
+    },
+    {
+      "title": "The Strays",
+      "type": "film",
+      "date": 2023,
+      "genres": ["thriller", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Zombieland",
+      "type": "film",
+      "date": 2009,
+      "genres": ["horror", "commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Nimona",
+      "type": "film",
+      "date": 2023,
+      "genres": ["animazione", "fantasy", "avventura"],
+      "rewatch": 0
+    },
+    {
+      "title": "Gli stagisti",
+      "type": "film",
+      "date": 2013,
+      "genres": ["commedia"],
+      "note": "in lista: 'the internship' (The Internship)",
+      "rewatch": 0
+    },
+    {
+      "title": "Zohan - Tutte le donne vengono al pettine",
+      "type": "film",
+      "date": 2008,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Ava",
+      "type": "film",
+      "date": 2020,
+      "genres": ["azione", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Jack Reacher - La prova decisiva",
+      "type": "film",
+      "date": 2012,
+      "genres": ["azione", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Jack Reacher - Punto di non ritorno",
+      "type": "film",
+      "date": 2016,
+      "genres": ["azione", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Voglio mangiare il tuo pancreas",
+      "type": "anime",
+      "date": 2018,
+      "genres": ["animazione", "drammatico", "sentimentale"],
+      "rewatch": 0
+    },
+    {
+      "title": "Jumper - Senza confini",
+      "type": "film",
+      "date": 2008,
+      "genres": ["fantascienza", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "You People",
+      "type": "film",
+      "date": 2023,
+      "genres": ["commedia", "sentimentale"],
+      "rewatch": 0
+    },
+    {
+      "title": "Il funerale è servito",
+      "type": "film",
+      "date": 2007,
+      "genres": ["commedia"],
+      "note": "assunto Death at a Funeral; da verificare",
+      "rewatch": 0
+    },
+    {
+      "title": "White Men Can't Jump",
+      "type": "film",
+      "date": 1992,
+      "genres": ["commedia", "sport"],
+      "note": "assunto l'originale; esiste un remake del 2023",
+      "rewatch": 0
+    },
+    {
+      "title": "Bastardi in divisa",
+      "type": "film",
+      "date": 2014,
+      "genres": ["commedia", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "Vicini del terzo tipo",
+      "type": "film",
+      "date": 2012,
+      "genres": ["commedia", "fantascienza"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Boys",
+      "type": "serie",
+      "date": 2019,
+      "genres": ["supereroi", "azione", "commedia nera"],
+      "rewatch": 0
+    },
+    {
+      "title": "Vi presento Joe Black",
+      "type": "film",
+      "date": 1998,
+      "genres": ["drammatico", "fantasy", "sentimentale"],
+      "note": "in lista: 'Ti presento Joe Black'",
+      "rewatch": 0
+    },
+    {
+      "title": "Invincible",
+      "type": "serie",
+      "date": 2021,
+      "genres": ["animazione", "supereroi", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "Dune",
+      "type": "film",
+      "date": 2021,
+      "genres": ["fantascienza", "avventura"],
+      "rewatch": 0
+    },
+    {
+      "title": "Dune - Parte due",
+      "type": "film",
+      "date": 2024,
+      "genres": ["fantascienza", "avventura"],
+      "rewatch": 0
+    },
+    {
+      "title": "Dio esiste e vive a Bruxelles",
+      "type": "film",
+      "date": 2015,
+      "genres": ["commedia", "fantasy"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Fall Guy",
+      "type": "film",
+      "date": 2024,
+      "genres": ["azione", "commedia"],
+      "rewatch": 2
+    },
+    {
+      "title": "Ex Machina",
+      "type": "film",
+      "date": 2014,
+      "genres": ["fantascienza", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Creep",
+      "type": "film",
+      "date": 2014,
+      "genres": ["horror", "thriller", "found footage"],
+      "rewatch": 0
+    },
+    {
+      "title": "ESP - Fenomeni paranormali",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "note": "titolo non identificato con certezza",
+      "rewatch": 2
+    },
+    {
+      "title": "ESP 2",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "note": "seguito del precedente; titolo non identificato con certezza",
+      "rewatch": 2
+    },
+    {
+      "title": "Insospettabili sospetti",
+      "type": "film",
+      "date": 1995,
+      "genres": ["thriller", "crime", "mistero"],
+      "note": "titolo originale The Usual Suspects",
+      "rewatch": 0
+    },
+    {
+      "title": "The Butterfly Effect",
+      "type": "film",
+      "date": 2004,
+      "genres": ["fantascienza", "thriller", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Colpi di fortuna",
+      "type": "film",
+      "date": 2013,
+      "genres": ["commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "I poliziotti di riserva",
+      "type": "film",
+      "date": 2010,
+      "genres": ["commedia", "azione"],
+      "note": "titolo originale The Other Guys",
+      "rewatch": 0
+    },
+    {
+      "title": "Vinland Saga",
+      "type": "anime",
+      "date": 2019,
+      "genres": ["animazione", "azione", "storico", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Dragged Across Concrete - Il giustiziere",
+      "type": "film",
+      "date": 2018,
+      "genres": ["crime", "thriller"],
+      "note": "titolo italiano da verificare",
+      "rewatch": 0
+    },
+    {
+      "title": "Shooter",
+      "type": "film",
+      "date": 2007,
+      "genres": ["azione", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "La terrazza sul lago",
+      "type": "film",
+      "date": 2008,
+      "genres": ["thriller"],
+      "note": "assunto Lakeview Terrace; da verificare",
+      "rewatch": 0
+    },
+    {
+      "title": "Real Steel",
+      "type": "film",
+      "date": 2011,
+      "genres": ["fantascienza", "azione", "sport"],
+      "rewatch": 0
+    },
+    {
+      "title": "Ocean's Eleven - Fate il vostro gioco",
+      "type": "film",
+      "date": 2001,
+      "genres": ["crime", "commedia", "thriller"],
+      "rewatch": 2
+    },
+    {
+      "title": "Ocean's Twelve",
+      "type": "film",
+      "date": 2004,
+      "genres": ["crime", "commedia", "thriller"],
+      "rewatch": 1
+    },
+    {
+      "title": "Ocean's Thirteen",
+      "type": "film",
+      "date": 2007,
+      "genres": ["crime", "commedia", "thriller"],
+      "rewatch": 1
+    },
+    {
+      "title": "Ocean's 8",
+      "type": "film",
+      "date": 2018,
+      "genres": ["crime", "commedia", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Io sono nessuno",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "note": "titolo non identificato con certezza",
+      "rewatch": 1
+    },
+    {
+      "title": "Infranto",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "note": "titolo non identificato",
+      "rewatch": 0
+    },
+    {
+      "title": "Io sono la fine del mondo",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "note": "titolo non identificato con certezza",
+      "rewatch": 0
+    },
+    {
+      "title": "Virus letale",
+      "type": "film",
+      "date": 1995,
+      "genres": ["thriller", "drammatico", "fantascienza"],
+      "note": "titolo originale Outbreak",
+      "rewatch": 0
+    },
+    {
+      "title": "Il mostro di Cleveland",
+      "type": "film",
+      "date": null,
+      "genres": ["drammatico", "thriller"],
+      "note": "ipotesi: film TV su un caso reale (Cleveland Abduction, 2015); da verificare",
+      "rewatch": 0
+    },
+    {
+      "title": "The Mexican - Amore senza la sicura",
+      "type": "film",
+      "date": 2001,
+      "genres": ["commedia", "sentimentale", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "Bullet Train",
+      "type": "film",
+      "date": 2022,
+      "genres": ["azione", "commedia", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "V per Vendetta",
+      "type": "film",
+      "date": 1995,
+      "genres": ["azione", "thriller politico"],
+      "rewatch": 8
+    },
+    {
+      "title": "2001 Odissea nello spazio",
+      "type": "film",
+      "date": 1968,
+      "genres": ["fantascienza"],
+      "rewatch": 0
+    },
+    {
+      "title": "Fury",
+      "type": "film",
+      "date": 2014,
+      "genres": ["guerra", "drammatico", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Adam Project",
+      "type": "film",
+      "date": 2022,
+      "genres": ["fantascienza", "avventura", "commedia"],
+      "rewatch": 0
+    },
+    {
+      "title": "Red Notice",
+      "type": "film",
+      "date": 2021,
+      "genres": ["azione", "commedia", "crime"],
+      "rewatch": 0
+    },
+    {
+      "title": "2012",
+      "type": "film",
+      "date": 2009,
+      "genres": ["fantascienza", "catastrofico", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "Spectral",
+      "type": "film",
+      "date": 2016,
+      "genres": ["fantascienza", "azione", "guerra"],
+      "rewatch": 0
+    },
+    {
+      "title": "Army of the Dead",
+      "type": "film",
+      "date": 2021,
+      "genres": ["horror", "azione", "crime"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Killer",
+      "type": "film",
+      "date": 2023,
+      "genres": ["thriller", "azione", "crime"],
+      "note": "assunto il film di Fincher; esiste anche quello di John Woo (1989)",
+      "rewatch": 0
+    },
+    {
+      "title": "Gifted - Il dono del talento",
+      "type": "film",
+      "date": 2017,
+      "genres": ["drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Fra la via Emilia e il west",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "note": "titolo non identificato con certezza",
+      "rewatch": 0
+    },
+    {
+      "title": "Minority Report",
+      "type": "film",
+      "date": 2002,
+      "genres": ["fantascienza", "thriller", "azione"],
+      "rewatch": 1
+    },
+    {
+      "title": "The Lobster",
+      "type": "film",
+      "date": 2015,
+      "genres": ["fantascienza", "drammatico", "commedia nera"],
+      "rewatch": 0
+    },
+    {
+      "title": "Sto pensando di finirla qui",
+      "type": "film",
+      "date": 2020,
+      "genres": ["thriller", "drammatico", "psicologico"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Grand Budapest Hotel",
+      "type": "film",
+      "date": 2014,
+      "genres": ["commedia", "drammatico", "avventura"],
+      "rewatch": 0
+    },
+    {
+      "title": "Se7en",
+      "type": "film",
+      "date": 1995,
+      "genres": ["thriller", "crime", "giallo"],
+      "note": "in lista: 'seven'",
+      "rewatch": 0
+    },
+    {
+      "title": "Duel",
+      "type": "film",
+      "date": 1971,
+      "genres": ["thriller", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "Suxbad - Tre menti sopra il pelo",
+      "type": "film",
+      "date": 2007,
+      "genres": ["commedia", "teen"],
+      "note": "in lista: 'Superbad'; titolo italiano da verificare",
+      "rewatch": 0
+    },
+    {
+      "title": "Matrix",
+      "type": "film",
+      "date": 1999,
+      "genres": ["fantascienza", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "[REC]",
+      "type": "film",
+      "date": 2007,
+      "genres": ["horror", "found footage"],
+      "rewatch": 2
+    },
+    {
+      "title": "[REC] 2",
+      "type": "film",
+      "date": 2009,
+      "genres": ["horror", "found footage"],
+      "rewatch": 2
+    },
+    {
+      "title": "[REC] 3 - Génesis",
+      "type": "film",
+      "date": 2012,
+      "genres": ["horror", "commedia"],
+      "rewatch": 2
+    },
+    {
+      "title": "[REC] 4 - Apocalypse",
+      "type": "film",
+      "date": 2014,
+      "genres": ["horror"],
+      "rewatch": 2
+    },
+    {
+      "title": "Chernobyl Diaries - La mutazione",
+      "type": "film",
+      "date": 2012,
+      "genres": ["horror", "thriller"],
+      "rewatch": 1
+    },
+    {
+      "title": "The Descent - Discesa nelle tenebre",
+      "type": "film",
+      "date": 2005,
+      "genres": ["horror"],
+      "note": "in lista: 'The descents'",
+      "rewatch": 0
+    },
+    {
+      "title": "La profezia del male",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "note": "titolo non identificato",
+      "rewatch": 0
+    },
+    {
+      "title": "Imaginary",
+      "type": "film",
+      "date": 2024,
+      "genres": ["horror"],
+      "rewatch": 0
+    },
+    {
+      "title": "Quella casa nel bosco",
+      "type": "film",
+      "date": 2012,
+      "genres": ["horror", "commedia", "fantascienza"],
+      "rewatch": 0
+    },
+    {
+      "title": "Smiley",
+      "type": "film",
+      "date": 2012,
+      "genres": ["horror"],
+      "note": "assunta la versione del 2012; esiste anche Smile (2022)",
+      "rewatch": 0
+    },
+    {
+      "title": "The Signal",
+      "type": "film",
+      "date": 2014,
+      "genres": ["fantascienza", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Ted",
+      "type": "film",
+      "date": 2012,
+      "genres": ["commedia", "fantasy"],
+      "rewatch": 0
+    },
+    {
+      "title": "Ted 2",
+      "type": "film",
+      "date": 2015,
+      "genres": ["commedia", "fantasy"],
+      "rewatch": 0
+    },
+    {
+      "title": "Autopsy",
+      "type": "film",
+      "date": 2016,
+      "genres": ["horror", "mistero"],
+      "note": "assunto The Autopsy of Jane Doe; da verificare",
+      "rewatch": 0
+    },
+    {
+      "title": "Immaculate - La prescelta",
+      "type": "film",
+      "date": 2024,
+      "genres": ["horror"],
+      "rewatch": 0
+    },
+    {
+      "title": "Final Destination",
+      "type": "film",
+      "date": 2000,
+      "genres": ["horror", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Silent Hill",
+      "type": "film",
+      "date": 2006,
+      "genres": ["horror"],
+      "rewatch": 0
+    },
+    {
+      "title": "Silent Hill: Revelation",
+      "type": "film",
+      "date": 2012,
+      "genres": ["horror"],
+      "note": "in lista: 'Silent hill 2'",
+      "rewatch": 0
+    },
+    {
+      "title": "La casa in fondo al lago",
+      "type": "film",
+      "date": null,
+      "genres": [],
+      "note": "titolo non identificato",
+      "rewatch": 0
+    },
+    {
+      "title": "Disaster Movie",
+      "type": "film",
+      "date": 2008,
+      "genres": ["commedia", "parodia"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Bay",
+      "type": "film",
+      "date": 2012,
+      "genres": ["horror", "found footage"],
+      "rewatch": 0
+    },
+    {
+      "title": "Polaroid",
+      "type": "film",
+      "date": 2019,
+      "genres": ["horror"],
+      "rewatch": 0
+    },
+    {
+      "title": "L'attimo fuggente",
+      "type": "film",
+      "date": 1989,
+      "genres": ["drammatico"],
+      "rewatch": 3
+    },
+    {
+      "title": "Le ali della libertà",
+      "type": "film",
+      "date": 1994,
+      "genres": ["drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Punisher",
+      "type": "film",
+      "date": null,
+      "genres": ["supereroi", "azione"],
+      "note": "ambiguo: film del 2004, film del 2008 o serie del 2017",
+      "rewatch": 0
+    },
+    {
+      "title": "Il problema dei tre corpi",
+      "type": "serie",
+      "date": 2024,
+      "genres": ["fantascienza", "drammatico"],
+      "note": "assunta la serie Netflix; esiste anche quella cinese del 2023",
+      "rewatch": 0
+    },
+    {
+      "title": "Spaceman",
+      "type": "film",
+      "date": 2024,
+      "genres": ["fantascienza", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "Ghost Rider",
+      "type": "film",
+      "date": 2007,
+      "genres": ["supereroi", "fantasy", "azione"],
+      "rewatch": 0
+    },
+    {
+      "title": "This Is Where I Leave You",
+      "type": "film",
+      "date": 2014,
+      "genres": ["commedia", "drammatico"],
+      "rewatch": 0
+    },
+    {
+      "title": "10 Cloverfield Lane",
+      "type": "film",
+      "date": 2016,
+      "genres": ["fantascienza", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Il silenzio degli innocenti",
+      "type": "film",
+      "date": 1991,
+      "genres": ["thriller", "horror", "crime"],
+      "rewatch": 0
+    },
+    {
+      "title": "Il sapore del successo",
+      "type": "film",
+      "date": 2015,
+      "genres": ["commedia", "drammatico"],
+      "note": "titolo originale Burnt",
+      "rewatch": 0
+    },
+    {
+      "title": "Civil War",
+      "type": "film",
+      "date": 2024,
+      "genres": ["azione", "drammatico", "thriller"],
+      "note": "assunto il film di Alex Garland; esiste anche Captain America: Civil War (2016)",
+      "rewatch": 0
+    },
+    {
+      "title": "Whiplash",
+      "type": "film",
+      "date": 2014,
+      "genres": ["drammatico", "musicale"],
+      "rewatch": 0
+    },
+    {
+      "title": "Una notte a New York",
+      "type": "film",
+      "date": 2023,
+      "genres": [],
+      "rewatch": 0
+    },
+    {
+      "title": "Resident Evil",
+      "type": "film",
+      "date": 2026,
+      "genres": ["horror"],
+      "note": "in lista: 'resident evil 2026'",
+      "rewatch": 0
+    },
+    {
+      "title": "Clayface",
+      "type": "film",
+      "date": 2026,
+      "genres": ["supereroi", "horror"],
+      "rewatch": 0
+    },
+    {
+      "title": "The Blair Witch Project",
+      "type": "film",
+      "date": 1999,
+      "genres": ["found footage", "horror"],
+      "rewatch": 1
+    },
+    {
+      "title": "Reacher",
+      "type": "serie",
+      "date": 2022,
+      "genres": ["azione", "thriller"],
+      "rewatch": 0
+    },
+    {
+      "title": "Un Maggiolino tutto matto",
+      "type": "film",
+      "date": 1968,
+      "genres": ["commedia"],
+      "rewatch": 0
+    }
+  ]
+}
