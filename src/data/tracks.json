@@ -302,7 +302,19 @@
   "Farewell": {
     "slug": "farewell",
     "title": "Farewell",
-    "band": "Modern Baseball",
+    "band": "Francesco Guccini",
     "file": "farewell.txt"
+  },
+  "Via Paolo Fabbri 43": {
+    "slug": "viapaolofabbri",
+    "title": "Via Paolo Fabbri 43",
+    "band": "Francesco Guccini",
+    "file": "viapaolofabbri.txt"
+  },
+  "Venderò": {
+    "slug": "vendero",
+    "title": "Venderò",
+    "band": "Edoardo Bennato",
+    "file": "vendero.txt"
   }
 }
