@@ -15,6 +15,20 @@
       "rewatch": 6
     },
     {
+      "title": "Project Hail Mary",
+      "type": "film",
+      "date": 2026,
+      "genres": ["fantascienza"],
+      "rewatch": 0
+    },
+    {
+      "title": "Obsession",
+      "type": "film",
+      "date": 2026,
+      "genres": ["horror"],
+      "rewatch": 0
+    },
+    {
       "title": "Role Models",
       "type": "film",
       "date": 2008,
