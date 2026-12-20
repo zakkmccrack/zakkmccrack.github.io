@@ -367,6 +367,20 @@
       "rewatch": 0
     },
     {
+      "title": "V/H/S",
+      "type": "film",
+      "date": 2012,
+      "genres": ["horror"],
+      "rewatch": 0
+    },
+    {
+      "title": "V/H/S 2",
+      "type": "film",
+      "date": 2013,
+      "genres": ["horror"],
+      "rewatch": 0
+    },
+    {
       "title": "Diario di una schiappa",
       "type": "film",
       "date": 2010,
